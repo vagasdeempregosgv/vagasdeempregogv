@@ -4,8 +4,51 @@
     "nome": "Raimundo Oliveira",
     "cargo": "Editor e autor do Vagas de Emprego GV",
     "email": "contato@vagasdeempregogv.com.br",
-    "bio": "Raimundo Oliveira é o editor responsável pelo Vagas de Emprego GV. Acompanha as listas oficiais do SINE, os editais de concursos e as notícias de trabalho que afetam quem vive na Grande Vitória e no litoral sul do Espírito Santo, sempre com link para a fonte oficial de cada informação.",
-    "assuntos": ["SINE Anchieta e SINE ES", "vagas de emprego no litoral sul do ES", "concursos públicos", "direitos e benefícios do trabalhador"],
-    "redes": []
+    "bio": "Raimundo Oliveira é capixaba e escreve sobre emprego e trabalho no Espírito Santo desde 2014. É editor do Vagas de Emprego GV, site no ar desde 2018, e checa cada vaga e notícia na fonte oficial antes de publicar.",
+    "assuntos": [
+      "SINE Anchieta e SINE ES",
+      "vagas de emprego no Espírito Santo",
+      "Trabalhe Conosco e currículo",
+      "concursos públicos",
+      "direitos e benefícios do trabalhador",
+      "Guarapari e litoral sul do ES"
+    ],
+    "redes": [
+      "https://www.linkedin.com/in/raimundooliveira/",
+      "https://www.instagram.com/raimundooliveirapro/",
+      "https://www.youtube.com/@raimundooliveirapro",
+      "https://x.com/RaimundoOliPro",
+      "https://redevix.com/autor/raimundo-oliveira/",
+      "https://vixrh.com/author/raimundo-oliveira/"
+    ],
+    "foto": "/img/autores/raimundo-oliveira-400.webp",
+    "foto_pequena": "/img/autores/raimundo-oliveira-160.webp",
+    "bio_longa": [
+      "Raimundo Oliveira é capixaba e pesquisa, escreve e publica conteúdo sobre emprego no Espírito Santo e no Brasil desde 2014. A motivação veio da própria experiência de procurar vagas em jornal e enviar currículos pelo \"Trabalhe Conosco\" das empresas.",
+      "É o editor do Vagas de Emprego GV, site criado em 2018 para reunir vagas, listas do SINE e notícias de trabalho da Grande Vitória e do litoral sul do Espírito Santo, sempre com o link da fonte oficial de cada informação.",
+      "Também é fundador e editor-chefe da Rede Vix, onde publica notícias e guias desde 2014, fundador e editor da Vix RH, site de vagas e orientação de carreira, e responsável pela Folha Meaípe, portal de notícias de Meaípe e Guarapari."
+    ],
+    "trajetoria": [
+      {
+        "site": "Rede Vix",
+        "url": "https://redevix.com/autor/raimundo-oliveira/",
+        "funcao": "Fundador e editor-chefe, escreve desde 2014"
+      },
+      {
+        "site": "Vix RH",
+        "url": "https://vixrh.com/author/raimundo-oliveira/",
+        "funcao": "Fundador e editor; conteúdo sobre emprego desde 2014"
+      },
+      {
+        "site": "Folha Meaípe",
+        "url": "https://folhameaipe.com/",
+        "funcao": "Responsável pelo portal de notícias de Meaípe e Guarapari"
+      },
+      {
+        "site": "Vagas de Emprego GV",
+        "url": "https://vagasdeempregogv.com.br/",
+        "funcao": "Editor, site no ar desde 2018"
+      }
+    ]
   }
 ]

@@ -243,19 +243,20 @@ function lateral(string $atual = ''): string {
 function pessoa(array $a): array {
     return ['@type' => 'Person', '@id' => abs_url('/autor/' . $a['slug'] . '/#pessoa'), 'name' => $a['nome'], 'url' => abs_url('/autor/' . $a['slug'] . '/'),
         'jobTitle' => $a['cargo'], 'email' => $a['email'], 'description' => $a['bio'], 'knowsAbout' => $a['assuntos'],
-        'worksFor' => ['@id' => abs_url('/#organizacao')]] + ($a['redes'] ? ['sameAs' => $a['redes']] : []);
+        'worksFor' => ['@id' => abs_url('/#organizacao')],
+        'image' => ['@type' => 'ImageObject', 'url' => abs_url($a['foto']), 'width' => 400, 'height' => 400],
+        'nationality' => 'Brasil', 'homeLocation' => ['@type' => 'Place', 'name' => 'Espírito Santo, Brasil']] + ($a['redes'] ? ['sameAs' => $a['redes']] : []);
 }
 
 function caixaAutor(array $a): string {
-    $ini = implode('', array_map(fn($w) => mb_substr($w, 0, 1), array_slice(explode(' ', $a['nome']), 0, 2)));
-    return '<aside class="autor-caixa" aria-label="Sobre o autor"><span class="autor-av" aria-hidden="true">' . e($ini) . '</span><div><p class="autor-nome"><a href="/autor/' . e($a['slug']) . '/">' . e($a['nome']) . '</a></p><p class="autor-cargo">' . e($a['cargo']) . '</p><p>' . e($a['bio']) . '</p><p class="autor-links"><a href="mailto:' . e($a['email']) . '">' . e($a['email']) . '</a> · <a href="/politica-editorial/">Política editorial</a></p></div></aside>';
+    return '<aside class="autor-caixa" aria-label="Sobre o autor"><img class="autor-foto" src="' . e($a['foto_pequena']) . '" width="80" height="80" alt="Foto de ' . e($a['nome']) . '" loading="lazy" decoding="async"><div><p class="autor-nome"><a href="/autor/' . e($a['slug']) . '/">' . e($a['nome']) . '</a></p><p class="autor-cargo">' . e($a['cargo']) . '</p><p>' . e($a['bio']) . '</p><p class="autor-links"><a href="/autor/' . e($a['slug']) . '/">Ver perfil completo</a> · <a href="mailto:' . e($a['email']) . '">' . e($a['email']) . '</a> · <a href="/politica-editorial/">Política editorial</a></p></div></aside>';
 }
 
 function org(): array {
     global $cfg;
     return ['@type' => 'Organization', '@id' => abs_url('/#organizacao'), 'name' => $cfg['nome'], 'url' => abs_url('/'),
         'logo' => ['@type' => 'ImageObject', 'url' => abs_url($cfg['logo']), 'width' => 512, 'height' => 512],
-        'email' => $cfg['email_contato']];
+        'email' => $cfg['email_contato'], 'foundingDate' => $cfg['fundacao'] ?? null, 'founder' => ['@id' => abs_url('/autor/raimundo-oliveira/#pessoa')]];
 }
 
 /* ======================= limpeza da saída ======================= */
@@ -349,7 +350,7 @@ foreach ($posts as $i => $p) {
 <header class="materia-cab"><p class="chapeu"><a href="/categoria/' . e($cat['slug']) . '/">' . e($cat['nome']) . '</a> · ' . ($noticia ? 'Notícia' : 'Guia') . '</p>
 <h1>' . e($p['titulo']) . '</h1>' .
         ($p['linha_fina'] ? '<p class="linha-fina">' . e($p['linha_fina']) . '</p>' : '') .
-        '<p class="byline"><span>Por <a href="/autor/' . e($autor['slug']) . '/" rel="author">' . e($autor['nome']) . '</a></span><span>Publicado em <time datetime="' . e(iso($p['publicado'])) . '">' . data_br($p['publicado']) . ', às ' . date('G\hi', strtotime($p['publicado'])) . '</time></span>' . $atualizado . '</p></header>' .
+        '<p class="byline"><img class="byline-foto" src="' . e($autor['foto_pequena']) . '" width="36" height="36" alt="" decoding="async"><span>Por <a href="/autor/' . e($autor['slug']) . '/" rel="author">' . e($autor['nome']) . '</a></span><span>Publicado em <time datetime="' . e(iso($p['publicado'])) . '">' . data_br($p['publicado']) . ', às ' . date('G\hi', strtotime($p['publicado'])) . '</time></span>' . $atualizado . '</p></header>' .
         $resumo . $img . $abertura . $toc . '<div class="texto">' . $corpo . '</div>' .
         caixaAutor($autor) . '
 </article>
@@ -366,13 +367,22 @@ foreach ($autores as $a) {
     foreach (array_filter($posts, fn($p) => $p['autor'] === $a['slug']) as $p) $lista .= cartao($p);
     $ld = ['@context' => 'https://schema.org', '@graph' => [org(), ['@type' => 'ProfilePage', 'url' => abs_url($url), 'name' => $a['nome'], 'mainEntity' => ['@id' => abs_url($url . '#pessoa')], 'inLanguage' => 'pt-BR'], pessoa($a), $migLd]];
     $ass = '';
-    foreach ($a['assuntos'] as $s) $ass .= '<li>' . e($s) . '</li>';
+    foreach ($a['assuntos'] as $x) $ass .= '<li>' . e($x) . '</li>';
+    $bio = '';
+    foreach ($a['bio_longa'] as $par) $bio .= '<p>' . e($par) . '</p>';
+    $traj = '';
+    foreach ($a['trajetoria'] as $t) $traj .= '<tr><td><a href="' . e($t['url']) . '"' . (str_starts_with($t['url'], $GLOBALS['D']) ? '' : ' target="_blank" rel="noopener"') . '>' . e($t['site']) . '</a></td><td>' . e($t['funcao']) . '</td></tr>';
+    $nomes = ['redevix.com' => 'Perfil na Rede Vix', 'vixrh.com' => 'Perfil na Vix RH', 'linkedin.com' => 'LinkedIn', 'instagram.com' => 'Instagram', 'youtube.com' => 'YouTube', '//x.com' => 'X (Twitter)'];
+    $redes = '';
+    foreach ($a['redes'] as $r) { $n = $r; foreach ($nomes as $k => $v) if (str_contains($r, $k)) { $n = $v; break; } $redes .= '<li><a href="' . e($r) . '" target="_blank" rel="noopener me">' . e($n) . '</a></li>'; }
     gravar($url, cabecalho([
         'titulo_seo' => $a['nome'] . ', editor do Vagas de Emprego GV: perfil e matérias',
         'og_titulo' => $a['nome'] . ': editor do Vagas de Emprego GV e autor das matérias de emprego no ES',
-        'descricao' => mb_substr($a['bio'], 0, 157) . '…', 'url' => $url, 'og_type' => 'profile', 'head_extra' => jsonld($ld),
-    ]) . topo() . '<div class="cx">' . $migHtml . '<div class="com-lateral"><div class="principal"><article class="materia"><header class="materia-cab"><h1>' . e($a['nome']) . '</h1><p class="linha-fina">' . e($a['cargo']) . '</p></header>' .
-        '<div class="texto"><p>' . e($a['bio']) . '</p><h2>Assuntos que acompanha</h2><ul>' . $ass . '</ul><h2>Contato</h2><p><a href="mailto:' . e($a['email']) . '">' . e($a['email']) . '</a></p></div></article>' .
+        'descricao' => 'Raimundo Oliveira escreve sobre emprego no Espírito Santo desde 2014. Editor do Vagas de Emprego GV, fundador da Rede Vix e da Vix RH. Veja perfil e matérias.',
+        'url' => $url, 'og_type' => 'profile', 'imagem' => $a['foto'], 'head_extra' => jsonld($ld),
+    ]) . topo() . '<div class="cx">' . $migHtml . '<div class="com-lateral"><div class="principal"><article class="materia perfil">
+<header class="perfil-cab"><img class="perfil-foto" src="' . e($a['foto']) . '" width="160" height="160" alt="Foto de ' . e($a['nome']) . '" fetchpriority="high"><div><h1>' . e($a['nome']) . '</h1><p class="linha-fina">' . e($a['cargo']) . '</p><p class="perfil-email"><a href="mailto:' . e($a['email']) . '">' . e($a['email']) . '</a></p></div></header>
+<div class="texto"><h2>Quem é ' . e($a['nome']) . '</h2>' . $bio . '<h2>Trajetória</h2><div class="tabela"><table><thead><tr><th>Site</th><th>Função</th></tr></thead><tbody>' . $traj . '</tbody></table></div><h2>Assuntos que acompanha</h2><ul>' . $ass . '</ul><h2>Redes e outros perfis</h2><ul>' . $redes . '</ul></div></article>' .
         '<section aria-labelledby="ma"><h2 id="ma">Matérias de ' . e($a['nome']) . '</h2><div class="grade">' . $lista . '</div></section></div>' . lateral() . '</div></div>' . rodape());
 }
 
