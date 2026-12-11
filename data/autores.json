@@ -2,53 +2,104 @@
   {
     "slug": "raimundo-oliveira",
     "nome": "Raimundo Oliveira",
-    "cargo": "Editor e autor do Vagas de Emprego GV",
+    "cargo": "Editor do Vagas de Emprego GV",
     "email": "contato@vagasdeempregogv.com.br",
-    "bio": "Raimundo Oliveira é capixaba e escreve sobre emprego e trabalho no Espírito Santo desde 2014. É editor do Vagas de Emprego GV, site no ar desde 2018, e checa cada vaga e notícia na fonte oficial antes de publicar.",
+    "bio": "Raimundo Oliveira é jornalista capixaba, com trajetória iniciada em 1994. Escreve sobre emprego no Espírito Santo desde 2014 e edita o Vagas de Emprego GV, conferindo cada vaga e notícia na fonte oficial.",
     "assuntos": [
       "SINE Anchieta e SINE ES",
-      "vagas de emprego no Espírito Santo",
+      "Vagas no Espírito Santo",
       "Trabalhe Conosco e currículo",
-      "concursos públicos",
-      "direitos e benefícios do trabalhador",
-      "Guarapari e litoral sul do ES"
+      "Concursos públicos",
+      "Direitos e benefícios do trabalhador",
+      "Guarapari e litoral sul"
     ],
     "redes": [
-      "https://www.linkedin.com/in/raimundooliveira/",
-      "https://www.instagram.com/raimundooliveirapro/",
-      "https://www.youtube.com/@raimundooliveirapro",
-      "https://x.com/RaimundoOliPro",
-      "https://redevix.com/autor/raimundo-oliveira/",
-      "https://vixrh.com/author/raimundo-oliveira/"
+      {
+        "nome": "LinkedIn",
+        "url": "https://www.linkedin.com/in/raimundooliveira/",
+        "icone": "linkedin",
+        "usuario": "raimundooliveira"
+      },
+      {
+        "nome": "Instagram",
+        "url": "https://www.instagram.com/raimundooliveirapro/",
+        "icone": "instagram",
+        "usuario": "@raimundooliveirapro"
+      },
+      {
+        "nome": "YouTube",
+        "url": "https://www.youtube.com/@raimundooliveirapro",
+        "icone": "youtube",
+        "usuario": "@raimundooliveirapro"
+      },
+      {
+        "nome": "X",
+        "url": "https://x.com/RaimundoOliPro",
+        "icone": "x",
+        "usuario": "@RaimundoOliPro"
+      }
     ],
     "foto": "/img/autores/raimundo-oliveira-400.webp",
     "foto_pequena": "/img/autores/raimundo-oliveira-160.webp",
     "bio_longa": [
-      "Raimundo Oliveira é capixaba e pesquisa, escreve e publica conteúdo sobre emprego no Espírito Santo e no Brasil desde 2014. A motivação veio da própria experiência de procurar vagas em jornal e enviar currículos pelo \"Trabalhe Conosco\" das empresas.",
-      "É o editor do Vagas de Emprego GV, site criado em 2018 para reunir vagas, listas do SINE e notícias de trabalho da Grande Vitória e do litoral sul do Espírito Santo, sempre com o link da fonte oficial de cada informação.",
-      "Também é fundador e editor-chefe da Rede Vix, onde publica notícias e guias desde 2014, fundador e editor da Vix RH, site de vagas e orientação de carreira, e responsável pela Folha Meaípe, portal de notícias de Meaípe e Guarapari."
+      "Raimundo Oliveira é capixaba e tem trajetória no jornalismo do Espírito Santo iniciada em 1994. Atua em comunicação e mídia digital desde 2004 e, desde 2014, pesquisa, escreve e publica conteúdo sobre emprego no estado e no Brasil.",
+      "A escolha do tema veio da própria experiência: ele procurou vagas em classificados de jornal e enviou currículos pelo \"Trabalhe Conosco\" das empresas. Hoje transforma listas oficiais do SINE, editais e comunicados de órgãos públicos em orientações práticas para quem procura trabalho.",
+      "No Vagas de Emprego GV, site no ar desde 2018, cobre as vagas da Grande Vitória e do litoral sul capixaba, com atenção especial a Guarapari, Anchieta e Piúma. Também é fundador e editor-chefe da Rede Vix, fundador e editor da Vix RH e responsável pela Folha Meaípe."
     ],
-    "trajetoria": [
+    "local": "Espírito Santo",
+    "marcos": [
       {
-        "site": "Rede Vix",
-        "url": "https://redevix.com/autor/raimundo-oliveira/",
-        "funcao": "Fundador e editor-chefe, escreve desde 2014"
+        "ano": "1994",
+        "texto": "Começa a trajetória no jornalismo capixaba."
       },
       {
-        "site": "Vix RH",
-        "url": "https://vixrh.com/author/raimundo-oliveira/",
-        "funcao": "Fundador e editor; conteúdo sobre emprego desde 2014"
+        "ano": "2004",
+        "texto": "Passa a atuar em comunicação e mídia digital."
       },
       {
-        "site": "Folha Meaípe",
-        "url": "https://folhameaipe.com/",
-        "funcao": "Responsável pelo portal de notícias de Meaípe e Guarapari"
+        "ano": "2014",
+        "texto": "Coloca no ar a Rede Vix e começa a escrever sobre emprego, base da Vix RH."
       },
       {
-        "site": "Vagas de Emprego GV",
-        "url": "https://vagasdeempregogv.com.br/",
-        "funcao": "Editor, site no ar desde 2018"
+        "ano": "2018",
+        "texto": "Cria o Vagas de Emprego GV, dedicado às vagas da Grande Vitória e do litoral sul."
       }
+    ],
+    "projetos": [
+      {
+        "nome": "Rede Vix",
+        "url": "https://redevix.com/autor/raimundo-oliveira/",
+        "funcao": "Fundador e editor-chefe",
+        "desc": "Portal capixaba de notícias, concursos, economia e variedades, com sede em Guarapari."
+      },
+      {
+        "nome": "Vix RH",
+        "url": "https://vixrh.com/author/raimundo-oliveira/",
+        "funcao": "Fundador e editor",
+        "desc": "Vagas com link oficial de candidatura, vagas por cidade e guias de currículo e entrevista."
+      },
+      {
+        "nome": "Folha Meaípe",
+        "url": "https://folhameaipe.com/",
+        "funcao": "Responsável",
+        "desc": "Portal de notícias de Meaípe e Guarapari."
+      },
+      {
+        "nome": "Raimundo Oliveira Pro",
+        "url": "https://www.youtube.com/@raimundooliveirapro",
+        "funcao": "Canal no YouTube",
+        "desc": "Vídeos sobre marketing digital, afiliados, ferramentas de IA e comércio eletrônico."
+      }
+    ],
+    "metodo": [
+      "Toda vaga e todo número publicado têm link para a fonte oficial: prefeitura, SINE, SETADES, gov.br, Diário Oficial ou edital.",
+      "As matérias mostram a data de publicação original e, quando revisadas, a data e a hora da atualização.",
+      "Listas vencidas recebem aviso no topo e link para a versão atual; erros são corrigidos com nota no fim do texto.",
+      "O site não cobra nada de candidatos e não faz intermediação de contratação."
+    ],
+    "perfis": [
+      "https://redevix.com/autor/raimundo-oliveira/",
+      "https://vixrh.com/author/raimundo-oliveira/"
     ]
   }
 ]
