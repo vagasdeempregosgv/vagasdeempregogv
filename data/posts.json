@@ -1,181 +1,238 @@
 [
-    {
-        "id_wp": 153,
-        "slug": "sine-anchieta-es-vagas",
-        "titulo": "Vagas SINE Anchieta ES: Confira Oportunidades Atualizadas e Como se Candidatar",
-        "linha_fina": "Novas vagas surgem frequentemente no SINE Anchieta — quem chega primeiro tem mais chances de contratação.",
-        "categoria": "sine-anchieta-es",
-        "publicado": "2026-05-25T19:14:29-03:00",
-        "atualizado": "2026-05-25T19:14:50-03:00",
-        "imagem": {
-            "src": "/img/posts/sine-anchieta-es-vagas-1200.webp",
-            "src_640": "/img/posts/sine-anchieta-es-vagas-640.webp",
-            "largura": 1200,
-            "altura": 675,
-            "alt": "Vagas SINE Anchieta ES: Confira Oportunidades Atualizadas e Como se Candidatar"
-        },
-        "conteudo": "<h2>Vagas Atualizadas do SINE Anchieta ES</h2>\n<p>As oportunidades são atualizadas frequentemente e podem mudar sem aviso prévio. Confira alguns dos cargos disponíveis no momento:</p>\n<p>Fonte oficial:<br><a target=\"_blank\" rel=\"noopener\" href=\"https://www.anchieta.es.gov.br/pagina/2087/sine-vagas-de-emprego\">SINE Anchieta – Página de Vagas</a></p>\n<h2>Tabela de Cargos Disponíveis</h2>\n<div class=\"tabela\"><table><thead><tr><th>Cargo</th><th>Vagas</th><th>Observações</th></tr></thead><tbody><tr><td>Padeiro</td><td>01</td><td>Experiência em carteira</td></tr><tr><td>Empregada Doméstica</td><td>01</td><td>Não exige experiência</td></tr><tr><td>Acabador de Marmoraria</td><td>01</td><td>Ensino médio + experiência</td></tr><tr><td>Auxiliar de Mecânico (PCD)</td><td>01</td><td>Exclusivo PCD</td></tr><tr><td>Cuidador de Idosos</td><td>03</td><td>Disponibilidade para dormir no local</td></tr><tr><td>Motorista Intermunicipal</td><td>02</td><td>CNH D ou E</td></tr><tr><td>Alinhador de Autos</td><td>01</td><td>Experiência</td></tr><tr><td>Mecânico de Autos</td><td>01</td><td>Experiência</td></tr><tr><td>Operador de Motosserra</td><td>03</td><td>Fundamental completo</td></tr><tr><td>Operador de Escavadeira</td><td>04</td><td>Curso + experiência</td></tr><tr><td>Operador de Pá Carregadeira</td><td>03</td><td>Curso + experiência</td></tr><tr><td>Carpinteiro</td><td>03</td><td>Experiência</td></tr><tr><td>Acabador</td><td>02</td><td>Experiência</td></tr><tr><td>Soldador Montador</td><td>03</td><td>Experiência</td></tr><tr><td>Ajudante de Motorista</td><td>01</td><td>Não exige experiência</td></tr><tr><td>Motorista (Categoria D)</td><td>01</td><td>Não exige experiência</td></tr></tbody></table></div>\n<p>Essas vagas são direcionadas principalmente para moradores de Anchieta, Guarapari e Piúma.</p>\n<h2>Como se candidatar</h2>\n<p>Para concorrer a uma vaga no SINE Anchieta:</p>\n<ul>\n<li>Compareça presencialmente ao local</li>\n<li>Leve documentos pessoais e currículo atualizado</li>\n<li>Solicite encaminhamento para a vaga desejada</li>\n</ul>\n<h2>Endereço e Atendimento</h2>\n<div class=\"tabela\"><table><thead><tr><th>Informação</th><th>Detalhes</th></tr></thead><tbody><tr><td>Local</td><td>Casa do Cidadão</td></tr><tr><td>Endereço</td><td>Av. Marechal Deodoro da Fonseca, Centro – Anchieta/ES</td></tr><tr><td>Horário</td><td>08h às 17h</td></tr><tr><td>Telefone</td><td>(28) 99254-7621</td></tr></tbody></table></div>\n<p>O atendimento é presencial e exige documentação completa.</p>\n<h2>Dicas para conseguir uma vaga mais rápido</h2>\n<ul>\n<li>Chegue cedo ao atendimento</li>\n<li>Leve currículo atualizado com PIS</li>\n<li>Tenha todos os documentos exigidos</li>\n<li>Candidate-se apenas a vagas compatíveis com seu perfil</li>\n</ul>\n<h2>Documentos necessários</h2>\n<ul>\n<li>RG e CPF</li>\n<li>Carteira de Trabalho</li>\n<li>Comprovante de residência</li>\n<li>Currículo atualizado</li>\n<li>Número do PIS</li>\n</ul>\n<h2>FAQ – Perguntas Frequentes</h2>\n<h3>As vagas mudam todos os dias?</h3><p>Sim, as vagas podem ser atualizadas diariamente.</p><h3>Precisa pagar para se candidatar?</h3><p>Não. O serviço do SINE é gratuito.</p><h3>Posso me candidatar online?</h3><p>Não. O encaminhamento é feito presencialmente.</p><h3>Quem pode participar?</h3><p>Qualquer pessoa com cadastro no SINE e dentro dos requisitos.</p>\n<h2>Conclusão</h2>\n<p>As vagas do SINE Anchieta ES representam uma excelente oportunidade para quem busca emprego em Anchieta, Guarapari e região. Acompanhar as atualizações e agir rápido pode ser decisivo para garantir uma vaga.</p>",
-        "faq": [
-            {
-                "q": "As vagas mudam todos os dias?",
-                "a": "Sim, as vagas podem ser atualizadas diariamente."
-            },
-            {
-                "q": "Precisa pagar para se candidatar?",
-                "a": "Não. O serviço do SINE é gratuito."
-            },
-            {
-                "q": "Posso me candidatar online?",
-                "a": "Não. O encaminhamento é feito presencialmente."
-            },
-            {
-                "q": "Quem pode participar?",
-                "a": "Qualquer pessoa com cadastro no SINE e dentro dos requisitos."
-            }
-        ]
+  {
+    "id_wp": 153,
+    "slug": "sine-anchieta-es-vagas",
+    "titulo": "Vagas SINE Anchieta ES: lista atualizada de cargos e como se candidatar",
+    "linha_fina": "A lista oficial de 10 de dezembro de 2026 tem 59 vagas em 19 cargos. Veja quais dispensam experiência e quais aceitam moradores de Guarapari.",
+    "categoria": "sine-anchieta-es",
+    "publicado": "2026-05-25T19:14:29-03:00",
+    "atualizado": "2026-12-11T19:45:00-03:00",
+    "imagem": {
+      "src": "/img/posts/sine-anchieta-es-vagas-1200.webp",
+      "src_640": "/img/posts/sine-anchieta-es-vagas-640.webp",
+      "largura": 1200,
+      "altura": 675,
+      "alt": "Vagas SINE Anchieta ES: Confira Oportunidades Atualizadas e Como se Candidatar"
     },
-    {
-        "id_wp": 156,
-        "slug": "inss-suspende-pagamentos-para-10-mil",
-        "titulo": "INSS Suspende Pagamentos para 10 Mil Pessoas por Falha em Agências",
-        "linha_fina": "Erro em credenciamento pode afetar seu benefício — entenda quem corre risco e como evitar bloqueios.",
-        "categoria": "noticias-da-grande-vitoria",
-        "publicado": "2026-05-25T19:08:54-03:00",
-        "atualizado": "2026-05-25T19:25:27-03:00",
-        "imagem": {
-            "src": "/img/posts/inss-suspende-pagamentos-para-10-mil-1200.webp",
-            "src_640": "/img/posts/inss-suspende-pagamentos-para-10-mil-640.webp",
-            "largura": 1200,
-            "altura": 675,
-            "alt": "INSS Suspende Pagamentos para 10 Mil Pessoas por Falha em Agências"
-        },
-        "conteudo": "<h2>O que aconteceu?</h2>\n<p>Uma falha no credenciamento de agências responsáveis pelo pagamento de benefícios levou o INSS a suspender pagamentos para cerca de 10 mil pessoas. O problema está relacionado a irregularidades no processo de autorização dessas instituições.</p>\n<p>Casos semelhantes já ocorreram quando o INSS suspendeu contratos ou credenciamentos de instituições financeiras por irregularidades, afetando temporariamente operações ligadas aos benefícios.</p>\n<h2>Por que os pagamentos foram suspensos?</h2>\n<p>A suspensão ocorreu devido a:</p>\n<ul>\n<li>Problemas no credenciamento de agências pagadoras</li>\n<li>Irregularidades administrativas</li>\n<li>Falhas na validação de instituições financeiras</li>\n<li>Necessidade de revisão e segurança nos pagamentos</li>\n</ul>\n<p>Esse tipo de medida é adotado para evitar fraudes e garantir que os benefícios sejam pagos corretamente.</p>\n<h2>Quem foi afetado?</h2>\n<p>Os principais afetados incluem:</p>\n<ul>\n<li>Aposentados</li>\n<li>Pensionistas</li>\n<li>Beneficiários que recebem por instituições específicas</li>\n<li>Pessoas vinculadas a agências com problemas cadastrais</li>\n</ul>\n<p>Importante: nem todos os beneficiários do INSS foram impactados.</p>\n<h2>O que fazer se seu pagamento foi suspenso</h2>\n<p>Se você foi afetado, siga estes passos:</p>\n<ol>\n<li>Acesse o aplicativo ou site Meu INSS</li>\n<li>Verifique o status do benefício</li>\n<li>Entre em contato pelo telefone 135</li>\n<li>Atualize seus dados cadastrais</li>\n<li>Procure uma agência do INSS, se necessário</li>\n</ol>\n<h2>Suspensão do INSS é comum?</h2>\n<p>Não é comum, mas pode acontecer em situações específicas. O próprio governo já esclareceu que não há suspensão geral de benefícios — casos são pontuais e ligados a regras específicas ou falhas administrativas.</p>\n<h2>Como evitar problemas no benefício</h2>\n<ul>\n<li>Mantenha seus dados atualizados</li>\n<li>Acompanhe extratos regularmente</li>\n<li>Evite intermediários desconhecidos</li>\n<li>Utilize apenas canais oficiais do INSS</li>\n</ul>\n<h2>FAQ – Perguntas Frequentes</h2>\n<h3>Todos os beneficiários foram afetados?</h3>\n<p>Não. Apenas quem estava vinculado a agências com problemas.</p>\n<h3>O pagamento foi cancelado definitivamente?</h3>\n<p>Não. A suspensão tende a ser temporária até regularização.</p>\n<h3>Como saber se fui afetado?</h3>\n<p>Consultando o Meu INSS ou pelo telefone 135.</p>\n<h3>Preciso ir até uma agência?</h3>\n<p>Somente se o problema não for resolvido online.</p>\n<h2>Conclusão</h2>\n<p>A suspensão de pagamentos do INSS para 10 mil pessoas acende um alerta sobre a importância de manter dados atualizados e acompanhar o benefício. Apesar do impacto, a medida é pontual e visa garantir mais segurança no sistema previdenciário.</p>",
-        "faq": [
-            {
-                "q": "Todos os beneficiários foram afetados?",
-                "a": "Não. Apenas quem estava vinculado a agências com problemas."
-            },
-            {
-                "q": "O pagamento foi cancelado definitivamente?",
-                "a": "Não. A suspensão tende a ser temporária até regularização."
-            },
-            {
-                "q": "Como saber se fui afetado?",
-                "a": "Consultando o Meu INSS ou pelo telefone 135."
-            },
-            {
-                "q": "Preciso ir até uma agência?",
-                "a": "Somente se o problema não for resolvido online."
-            }
-        ]
+    "conteudo": "<h2>Quantas vagas o SINE Anchieta tem agora</h2>\n<p>A lista oficial atualizada em 10 de dezembro de 2026 soma 59 vagas distribuídas em 19 cargos, com trabalho em Anchieta, Piúma e Iconha. Os cargos com mais vagas são de supermercado e comércio, como embalador, repositor e operador de caixa, seguidos por farmácia e transporte de cargas.</p>\n<div class=\"tabela\"><table><thead><tr><th>Cargo</th><th>Vagas</th><th>Local de trabalho</th><th>Requisitos</th><th>Aceita moradores de</th></tr></thead><tbody><tr><td>Técnico instalador e reparador de fibra óptica</td><td>1</td><td>Anchieta</td><td>Ensino médio, CNH B e experiência em CTPS</td><td>Anchieta, Piúma e Guarapari</td></tr><tr><td>Gerente de gráfica</td><td>1</td><td>Anchieta</td><td>Superior em andamento e experiência em CTPS</td><td>Anchieta</td></tr><tr><td>Repositor de mercadorias (farmácia)</td><td>1</td><td>Piúma</td><td>Ensino médio; não exige experiência</td><td>Anchieta e Piúma</td></tr><tr><td>Vendedor interno de perfumaria (farmácia)</td><td>3</td><td>Piúma</td><td>Ensino médio; não exige experiência</td><td>Anchieta e Piúma</td></tr><tr><td>Balconista de farmácia</td><td>5</td><td>Piúma</td><td>Ensino médio; não exige experiência</td><td>Anchieta e Piúma</td></tr><tr><td>Operador de caixa</td><td>7</td><td>Piúma</td><td>Ensino médio; não exige experiência</td><td>Anchieta e Piúma</td></tr><tr><td>Mecânico de refrigeração</td><td>1</td><td>Anchieta</td><td>Ensino técnico, experiência em CTPS; CNH B desejável</td><td>Anchieta e Piúma</td></tr><tr><td>Conferente de armazém</td><td>1</td><td>Iconha</td><td>Ensino médio e experiência em CTPS</td><td>Iconha, Anchieta e Piúma</td></tr><tr><td>Gerente de armazém</td><td>1</td><td>Iconha</td><td>Superior (logística, administração ou engenharia de produção) e experiência em CTPS</td><td>Iconha, Anchieta e Piúma</td></tr><tr><td>Ajudante de motorista</td><td>4</td><td>Iconha</td><td>Fundamental; não exige experiência</td><td>Iconha, Anchieta e Piúma</td></tr><tr><td>Motorista de caminhão</td><td>4</td><td>Iconha</td><td>Fundamental, CNH C e experiência em CTPS</td><td>Iconha, Anchieta e Piúma</td></tr><tr><td>Atendente</td><td>1</td><td>Anchieta</td><td>Ensino médio e experiência em atendimento ao público</td><td>Anchieta</td></tr><tr><td>Atendente de loja e mercados</td><td>2</td><td>Anchieta</td><td>Ensino médio e experiência em atendimento ao público</td><td>Anchieta</td></tr><tr><td>Condutor socorrista</td><td>2</td><td>Anchieta</td><td>Ensino médio, curso de veículo de urgência, APH, socorrista e CNH D</td><td>Anchieta, Piúma e Guarapari</td></tr><tr><td>Açougueiro</td><td>2</td><td>Anchieta</td><td>Não exige escolaridade nem experiência</td><td>Anchieta, Piúma e Guarapari</td></tr><tr><td>Operador de caixa</td><td>5</td><td>Anchieta</td><td>Não exige escolaridade nem experiência</td><td>Anchieta, Piúma e Guarapari</td></tr><tr><td>Repositor</td><td>7</td><td>Anchieta</td><td>Não exige escolaridade nem experiência</td><td>Anchieta, Piúma e Guarapari</td></tr><tr><td>Embalador</td><td>8</td><td>Anchieta</td><td>Não exige escolaridade nem experiência</td><td>Anchieta, Piúma e Guarapari</td></tr><tr><td>Operador de frios e laticínios</td><td>3</td><td>Anchieta</td><td>Não exige escolaridade nem experiência</td><td>Anchieta, Piúma e Guarapari</td></tr></tbody></table></div>\n<h2>Vagas que não exigem experiência</h2>\n<p>Dez dos 19 cargos não pedem experiência registrada na carteira de trabalho e somam 45 vagas. Entre eles estão embalador, repositor, operador de caixa, açougueiro e ajudante de motorista. Mesmo sem experiência, cada vaga mantém a escolaridade mínima e as cidades de moradia definidas pelo empregador.</p>\n<ul><li><strong>Repositor de mercadorias (farmácia)</strong> em Piúma: 1 vaga (ensino médio)</li><li><strong>Vendedor interno de perfumaria (farmácia)</strong> em Piúma: 3 vagas (ensino médio)</li><li><strong>Balconista de farmácia</strong> em Piúma: 5 vagas (ensino médio)</li><li><strong>Operador de caixa</strong> em Piúma: 7 vagas (ensino médio)</li><li><strong>Ajudante de motorista</strong> em Iconha: 4 vagas (fundamental)</li><li><strong>Açougueiro</strong> em Anchieta: 2 vagas (não exige escolaridade nem experiência)</li><li><strong>Operador de caixa</strong> em Anchieta: 5 vagas (não exige escolaridade nem experiência)</li><li><strong>Repositor</strong> em Anchieta: 7 vagas (não exige escolaridade nem experiência)</li><li><strong>Embalador</strong> em Anchieta: 8 vagas (não exige escolaridade nem experiência)</li><li><strong>Operador de frios e laticínios</strong> em Anchieta: 3 vagas (não exige escolaridade nem experiência)</li></ul>\n<h2>Quem mora em Guarapari pode se candidatar?</h2>\n<p>Sim, mas só a parte das vagas. Na lista de 10 de dezembro, sete cargos aceitam moradores de Guarapari e somam 28 vagas, todas com trabalho em Anchieta. As vagas de farmácia em Piúma aceitam apenas moradores de Anchieta e Piúma, e as de Iconha incluem Iconha, Anchieta e Piúma.</p>\n<div class=\"tabela\"><table><thead><tr><th>Cidade onde você mora</th><th>Cargos que aceitam</th><th>Vagas</th></tr></thead><tbody>\n<tr><td>Anchieta</td><td>19 cargos (todos)</td><td>59</td></tr>\n<tr><td>Piúma</td><td>16 cargos</td><td>55</td></tr>\n<tr><td>Guarapari</td><td>7 cargos</td><td>28</td></tr>\n<tr><td>Iconha</td><td>4 cargos</td><td>10</td></tr>\n</tbody></table></div>\n<h2>O que é o limite de cartas</h2>\n<p>Limite de cartas é quantos candidatos o SINE pode encaminhar para cada vaga. Na lista atual, quase todos os cargos aceitam o triplo do número de vagas: o cargo de embalador, com 8 vagas, aceita até 24 encaminhamentos. A exceção é operador de caixa em Piúma, com 7 vagas e 14 cartas.</p>\n<p>Quando o limite acaba, a vaga deixa de receber candidatos, mesmo que continue aparecendo na lista. Por isso vale chegar cedo ao atendimento.</p>\n<h2>Documentos e como se candidatar</h2>\n<p>O atendimento é presencial na Casa do Cidadão, das 8h às 17h. A prefeitura só atende quem leva toda a documentação pedida pela vaga e cumpre as exigências do empregador. Leve currículo atualizado com foto, documentos pessoais, carteira de trabalho, comprovante de residência e os certificados de cursos que a vaga pedir.</p>\n<ol>\n<li>Confira na tabela se você mora em uma cidade aceita e tem a escolaridade pedida.</li>\n<li>Separe os documentos e imprima o currículo com foto.</li>\n<li>Vá cedo à Casa do Cidadão e peça o encaminhamento para a vaga escolhida.</li>\n<li>Com a carta de encaminhamento, procure a empresa conforme a orientação do atendente.</li>\n</ol>\n<p>O passo a passo completo, com o que significa cada campo da lista, está no guia <a href=\"/vagas-de-emprego-no-sine-anchieta/\">Vagas de emprego no SINE Anchieta: como funciona e como se candidatar</a>.</p>\n<h2>Endereço e telefone do SINE Anchieta</h2>\n<p>O SINE Anchieta funciona na Casa do Cidadão, na Av. Marechal Deodoro da Fonseca, 767, Centro de Anchieta (ES). O atendimento presencial vai das 8h às 17h, e a prefeitura informa um telefone exclusivo para dúvidas sobre vagas: (28) 99254-7621. Confirme a vaga antes de se deslocar.</p>\n<div class=\"tabela\"><table><thead><tr><th>Informação</th><th>Dado oficial</th></tr></thead><tbody><tr><td>Local</td><td>Casa do Cidadão</td></tr><tr><td>Endereço</td><td>Av. Marechal Deodoro da Fonseca, 767, Centro, Anchieta/ES</td></tr><tr><td>Horário</td><td>8h às 17h, presencial</td></tr><tr><td>Telefone de vagas</td><td>(28) 99254-7621</td></tr></tbody></table></div>\n<h2>Perguntas frequentes</h2>\n<h3>Quantas vagas o SINE Anchieta tem hoje?</h3>\n<p>Na lista oficial atualizada em 10 de dezembro de 2026 são 59 vagas em 19 cargos. A lista muda com frequência, então confira a data no site da prefeitura.</p>\n<h3>Tem vaga sem experiência no SINE Anchieta?</h3>\n<p>Sim. Dez cargos, com 45 vagas, não exigem experiência em carteira, como embalador, repositor e operador de caixa.</p>\n<h3>Morador de Guarapari pode se candidatar?</h3>\n<p>Pode, em sete cargos que somam 28 vagas. As demais vagas aceitam só moradores de Anchieta, Piúma ou Iconha.</p>\n<h3>O SINE cobra para encaminhar?</h3>\n<p>Não. O serviço é gratuito. Desconfie de quem pede dinheiro para garantir vaga.</p>\n<p><strong>Fonte:</strong> <a href=\"https://www.anchieta.es.gov.br/pagina/2087/sine-vagas-de-emprego\" target=\"_blank\" rel=\"noopener\">Prefeitura Municipal de Anchieta — SINE: vagas de emprego</a>, lista atualizada em 10/12/2026 e consultada em 11/12/2026.</p>",
+    "faq": [
+      {
+        "q": "Quantas vagas o SINE Anchieta tem hoje?",
+        "a": "Na lista oficial atualizada em 10 de dezembro de 2026 são 59 vagas em 19 cargos. A lista muda com frequência, então confira a data no site da prefeitura."
+      },
+      {
+        "q": "Tem vaga sem experiência no SINE Anchieta?",
+        "a": "Sim. Dez cargos, com 45 vagas, não exigem experiência em carteira, como embalador, repositor e operador de caixa."
+      },
+      {
+        "q": "Morador de Guarapari pode se candidatar?",
+        "a": "Pode, em sete cargos que somam 28 vagas. As demais vagas aceitam só moradores de Anchieta, Piúma ou Iconha."
+      },
+      {
+        "q": "O SINE cobra para encaminhar?",
+        "a": "Não. O serviço é gratuito. Desconfie de quem pede dinheiro para garantir vaga."
+      }
+    ],
+    "tipo": "guia",
+    "resumo": [
+      "A Prefeitura de Anchieta atualizou em 10/12/2026 a lista do SINE: são 59 vagas em 19 cargos.",
+      "Dez cargos, que somam 45 vagas, não exigem experiência registrada na carteira de trabalho.",
+      "Moradores de Guarapari podem disputar 7 cargos (28 vagas). O atendimento é presencial, das 8h às 17h."
+    ],
+    "introducao": "<p>O SINE Anchieta publica na página da prefeitura a lista de vagas que a Casa do Cidadão pode encaminhar. Este guia reúne a lista mais recente em uma tabela só, mostra quem pode se candidatar a cada vaga e explica o que levar para não perder a viagem.</p><p>Os números foram conferidos na <a href=\"https://www.anchieta.es.gov.br/pagina/2087/sine-vagas-de-emprego\" target=\"_blank\" rel=\"noopener\">página oficial do SINE Anchieta</a>, atualizada em 10 de dezembro de 2026. As vagas podem ser preenchidas ou mudar sem aviso prévio.</p>",
+    "fontes": [
+      "https://www.anchieta.es.gov.br/pagina/2087/sine-vagas-de-emprego"
+    ],
+    "autor": "raimundo-oliveira"
+  },
+  {
+    "id_wp": 156,
+    "slug": "inss-suspende-pagamentos-para-10-mil",
+    "titulo": "INSS suspende pagamentos para 10 mil pessoas por falha em agências credenciadas",
+    "linha_fina": "Erro no sistema reativou 69 agências ligadas à Crefisa, banco com contrato suspenso desde 2025. Os pagamentos de maio foram bloqueados e redirecionados.",
+    "categoria": "noticias-da-grande-vitoria",
+    "publicado": "2026-05-25T19:08:54-03:00",
+    "atualizado": "2026-12-11T19:45:00-03:00",
+    "imagem": {
+      "src": "/img/posts/inss-suspende-pagamentos-para-10-mil-1200.webp",
+      "src_640": "/img/posts/inss-suspende-pagamentos-para-10-mil-640.webp",
+      "largura": 1200,
+      "altura": 675,
+      "alt": "INSS Suspende Pagamentos para 10 Mil Pessoas por Falha em Agências"
     },
-    {
-        "id_wp": 151,
-        "slug": "marinha-vagas-nivel-tecnico",
-        "titulo": "Marinha do Brasil abre vagas para nível técnico: veja como entrar",
-        "linha_fina": "Oportunidade rara: carreira militar com estabilidade, benefícios e formação paga — veja como aproveitar antes que as vagas acabem.",
-        "categoria": "noticias-da-grande-vitoria",
-        "publicado": "2026-05-25T18:59:46-03:00",
-        "atualizado": "2026-05-25T19:32:48-03:00",
-        "imagem": {
-            "src": "/img/posts/marinha-vagas-nivel-tecnico-1200.webp",
-            "src_640": "/img/posts/marinha-vagas-nivel-tecnico-640.webp",
-            "largura": 1200,
-            "altura": 675,
-            "alt": "Marinha do Brasil abre vagas para nível técnico: veja como entrar"
-        },
-        "conteudo": "<h2>Oportunidade na Marinha do Brasil</h2>\n<p>A Marinha do Brasil abriu novas oportunidades para candidatos com nível técnico que desejam seguir carreira militar. As vagas oferecem formação profissional, estabilidade e benefícios atrativos, sendo uma das portas de entrada mais buscadas no setor público.</p>\n<p>Para mais informações oficiais e inscrição, acesse:<br><a target=\"_blank\" rel=\"noopener\" href=\"https://www.marinha.mil.br/sspm/\">Marinha do Brasil – Ingresso</a></p>\n<h2>Por que essa oportunidade chama atenção</h2>\n<ul>\n<li>Estabilidade profissional garantida</li>\n<li>Salários durante e após a formação</li>\n<li>Crescimento na carreira militar</li>\n<li>Benefícios como assistência médica e alimentação</li>\n<li>Formação técnica financiada</li>\n</ul>\n<h2>Tabela de cargos e áreas técnicas</h2>\n<div class=\"tabela\"><table><thead><tr><th>Área Técnica</th><th>Requisito Principal</th><th>Destaque da Função</th></tr></thead><tbody><tr><td>Eletrotécnica</td><td>Curso técnico completo</td><td>Manutenção elétrica</td></tr><tr><td>Mecânica</td><td>Curso técnico completo</td><td>Equipamentos navais</td></tr><tr><td>Informática</td><td>Curso técnico completo</td><td>Sistemas e redes</td></tr><tr><td>Enfermagem</td><td>Curso técnico completo</td><td>Apoio à saúde</td></tr><tr><td>Edificações</td><td>Curso técnico completo</td><td>Infraestrutura</td></tr></tbody></table></div>\n<h2>Quem pode se inscrever</h2>\n<p>Para participar, é necessário:</p>\n<ul>\n<li>Ter ensino técnico na área escolhida</li>\n<li>Estar dentro da faixa etária exigida no edital</li>\n<li>Estar em dia com obrigações civis e militares</li>\n<li>Ter aptidão física e mental</li>\n</ul>\n<h2>Como funciona o processo seletivo</h2>\n<p>O processo geralmente inclui:</p>\n<ol>\n<li>Prova objetiva</li>\n<li>Inspeção de saúde</li>\n<li>Teste físico</li>\n<li>Avaliação psicológica</li>\n<li>Curso de formação</li>\n</ol>\n<h2>Passo a passo para se inscrever</h2>\n<ol>\n<li>Acesse o site oficial da Marinha</li>\n<li>Consulte o edital vigente</li>\n<li>Preencha o formulário online</li>\n<li>Pague a taxa de inscrição</li>\n<li>Acompanhe as etapas</li>\n</ol>\n<h2>Benefícios da carreira militar</h2>\n<ul>\n<li>Salário durante a formação</li>\n<li>Plano de saúde completo</li>\n<li>Alimentação e alojamento</li>\n<li>Estabilidade após ingresso</li>\n<li>Possibilidade de crescimento na carreira</li>\n</ul>\n<h2>Carreira na Marinha em 5 passos</h2>\n\n<p>Escolha da área → Inscrição → Prova → Testes físicos → Formação → Estabilidade</p>\n<h2>Dicas para aumentar suas chances</h2>\n<ul>\n<li>Estude provas anteriores</li>\n<li>Prepare-se fisicamente</li>\n<li>Leia o edital com atenção</li>\n<li>Organize documentos com antecedência</li>\n</ul>\n<h2>FAQ – Perguntas Frequentes</h2>\n<h3>Precisa ter experiência?</h3>\n<p>Não necessariamente, mas o curso técnico é obrigatório.</p>\n<h3>A formação é paga?</h3>\n<p>Sim, o candidato recebe durante o curso.</p>\n<h3>É muito concorrido?</h3>\n<p>Sim, por isso a preparação é essencial.</p>\n<h3>Posso escolher a área?</h3>\n<p>Sim, de acordo com sua formação técnica.</p>\n<h2>Conclusão</h2>\n<p>As vagas da Marinha para nível técnico representam uma oportunidade estratégica para quem busca estabilidade, crescimento e formação profissional. Com alta concorrência, sair na frente exige preparo e atenção ao edital.</p>",
-        "faq": [
-            {
-                "q": "Precisa ter experiência?",
-                "a": "Não necessariamente, mas o curso técnico é obrigatório."
-            },
-            {
-                "q": "A formação é paga?",
-                "a": "Sim, o candidato recebe durante o curso."
-            },
-            {
-                "q": "É muito concorrido?",
-                "a": "Sim, por isso a preparação é essencial."
-            },
-            {
-                "q": "Posso escolher a área?",
-                "a": "Sim, de acordo com sua formação técnica."
-            }
-        ]
+    "conteudo": "<h2>O que aconteceu</h2>\n<p>Agências da Crefisa que estavam descredenciadas voltaram a aparecer como ativas no sistema de pagamentos de benefícios, operado pela Dataprev. Com isso, pagamentos de maio chegaram a ser liberados por essas unidades. Ao identificar o erro, o INSS interrompeu o fluxo e bloqueou os repasses ligados às 69 agências.</p>\n<p>A Crefisa já estava fora da rede de pagamento de benefícios: o INSS suspendeu o contrato com a instituição em agosto de 2025, depois de reclamações de aposentados e pensionistas, segundo a <a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2025-08/inss-suspende-contrato-com-crefisa/\" target=\"_blank\" rel=\"noopener\">Agência Brasil</a>.</p>\n<h2>Quem foi afetado</h2>\n<p>A suspensão atingiu apenas aposentados e pensionistas cujo pagamento estava vinculado às agências credenciadas por engano, cerca de 10 mil pessoas em todo o país. Quem recebe por outros bancos não foi afetado. O problema envolveu os pagamentos referentes ao mês de maio de 2026.</p>\n<h2>O que muda para quem foi afetado</h2>\n<p>Segundo o INSS, os segurados afetados tiveram os pagamentos redirecionados automaticamente para outros bancos autorizados a pagar benefícios, e o órgão afirmou que não haveria prejuízo financeiro. Na prática, o dinheiro passa a ser sacado em outra instituição, e o segurado precisa conferir onde o valor foi depositado.</p>\n<h2>INSS e Dataprev divergem sobre a responsabilidade</h2>\n<p>O INSS atribuiu a falha à reativação indevida das agências no sistema de pagamentos. A Dataprev, empresa pública que opera esse sistema, afirmou que as validações e suspensões de credenciamento são responsabilidade do INSS. Para o segurado, a divergência não muda o caminho: o benefício deve ser conferido no extrato do Meu INSS.</p>\n<h2>Como conferir se o seu benefício foi afetado</h2>\n<p>A forma mais rápida é consultar o extrato de pagamento no Meu INSS, pelo aplicativo ou pelo site, com a conta gov.br. O extrato mostra o banco e a agência onde o benefício foi creditado. Também é possível tirar dúvidas pela Central 135.</p>\n<ol><li>Entre no aplicativo ou site Meu INSS com CPF e senha do gov.br.</li><li>Abra o serviço Extrato de Pagamento e confira o banco do mês de maio.</li><li>Se o banco mudou, procure a nova instituição com documento com foto.</li><li>Em caso de dúvida, ligue 135 e informe o número do benefício.</li></ol>\n<p>Desconfie de mensagens ou intermediários que ofereçam \"liberar\" o pagamento mediante taxa. O INSS não cobra por esse atendimento.</p>\n<h2>Perguntas frequentes</h2>\n<h3>Todos os aposentados do INSS foram afetados?</h3>\n<p>Não. Apenas cerca de 10 mil segurados que recebiam por agências da Crefisa credenciadas por engano.</p>\n<h3>Vou perder o dinheiro de maio?</h3>\n<p>Segundo o INSS, não. Os pagamentos foram redirecionados para outros bancos autorizados.</p>\n<h3>Como saber em qual banco ficou o meu benefício?</h3>\n<p>Pelo extrato de pagamento no Meu INSS ou pela Central 135.</p>\n<p><strong>Fontes:</strong> <a href=\"https://dol.com.br/noticias/brasil/942944/pagamentos-do-inss-sao-suspensos-para-10-mil-pessoas\" target=\"_blank\" rel=\"noopener\">DOL</a>; <a href=\"https://www.portaltela.com/noticias/economia/2026/05/25/pagamentos-do-inss-sao-suspensos-para-10-mil-por-falha-no-credenciamento/\" target=\"_blank\" rel=\"noopener\">Portal Tela</a>; <a href=\"https://fdr.com.br/2026/05/27/inss-envia-comunicado-e-suspende-pagamentos-apos-falhas/\" target=\"_blank\" rel=\"noopener\">FDR</a>; <a href=\"https://agenciabrasil.ebc.com.br/economia/noticia/2025-08/inss-suspende-contrato-com-crefisa/\" target=\"_blank\" rel=\"noopener\">Agência Brasil — INSS suspende contrato com a Crefisa (21/08/2025)</a>.</p>",
+    "faq": [
+      {
+        "q": "Todos os aposentados do INSS foram afetados?",
+        "a": "Não. Apenas cerca de 10 mil segurados que recebiam por agências da Crefisa credenciadas por engano."
+      },
+      {
+        "q": "Vou perder o dinheiro de maio?",
+        "a": "Segundo o INSS, não. Os pagamentos foram redirecionados para outros bancos autorizados."
+      },
+      {
+        "q": "Como saber em qual banco ficou o meu benefício?",
+        "a": "Pelo extrato de pagamento no Meu INSS ou pela Central 135."
+      }
+    ],
+    "tipo": "noticia",
+    "dataline": "BRASÍLIA (DF) —",
+    "resumo": [
+      "Cerca de 10 mil aposentados e pensionistas tiveram o pagamento de maio de 2026 suspenso.",
+      "A falha reativou 69 agências ligadas à Crefisa, que já estava com o contrato com o INSS suspenso.",
+      "Segundo o INSS, os pagamentos foram redirecionados para outros bancos, sem prejuízo financeiro."
+    ],
+    "lead": "O Instituto Nacional do Seguro Social (INSS) suspendeu nesta segunda-feira, 25 de maio de 2026, os pagamentos de maio de cerca de 10 mil aposentados e pensionistas. O bloqueio foi feito depois que o órgão identificou que 69 agências bancárias ligadas à Crefisa haviam sido credenciadas de forma indevida no sistema que processa os benefícios.",
+    "fontes": [
+      "https://dol.com.br/noticias/brasil/942944/pagamentos-do-inss-sao-suspensos-para-10-mil-pessoas",
+      "https://www.portaltela.com/noticias/economia/2026/05/25/pagamentos-do-inss-sao-suspensos-para-10-mil-por-falha-no-credenciamento/",
+      "https://fdr.com.br/2026/05/27/inss-envia-comunicado-e-suspende-pagamentos-apos-falhas/",
+      "https://agenciabrasil.ebc.com.br/economia/noticia/2025-08/inss-suspende-contrato-com-crefisa/"
+    ],
+    "autor": "raimundo-oliveira"
+  },
+  {
+    "id_wp": 151,
+    "slug": "marinha-vagas-nivel-tecnico",
+    "titulo": "Marinha abre 400 vagas para nível técnico: veja como entrar e as próximas etapas",
+    "linha_fina": "Concurso do Corpo Auxiliar de Praças é para quem tem curso técnico de nível médio e forma cabos para a Marinha. Veja requisitos, calendário e etapas.",
+    "categoria": "noticias-da-grande-vitoria",
+    "publicado": "2026-05-25T18:59:46-03:00",
+    "atualizado": "2026-12-11T19:45:00-03:00",
+    "imagem": {
+      "src": "/img/posts/marinha-vagas-nivel-tecnico-1200.webp",
+      "src_640": "/img/posts/marinha-vagas-nivel-tecnico-640.webp",
+      "largura": 1200,
+      "altura": 675,
+      "alt": "Marinha do Brasil abre vagas para nível técnico: veja como entrar"
     },
-    {
-        "id_wp": 55,
-        "slug": "sine-anchieta-hoje-04-05",
-        "titulo": "SINE Anchieta hoje (04/05): 24 vagas abertas em construção civil, Samarco e hotelaria para moradores do litoral sul do ES",
-        "linha_fina": "Oportunidades atendem quem mora em Anchieta, Guarapari e Piúma — e não exige experiência em várias delas. Saiba como se candidatar ainda hoje.",
-        "categoria": "sine-anchieta-es",
-        "publicado": "2026-05-04T19:39:19-03:00",
-        "atualizado": "2026-12-11T19:30:00-03:00",
-        "imagem": {
-            "src": "/img/posts/sine-anchieta-hoje-04-05-1200.webp",
-            "src_640": "/img/posts/sine-anchieta-hoje-04-05-640.webp",
-            "largura": 1200,
-            "altura": 675,
-            "alt": "Domine Vagas de emprego no sine anchieta com estas técnicas validadas e resultados reais"
-        },
-        "conteudo": "<p>O <a href=\"/vagas-de-emprego-no-sine-anchieta/\"><strong>SINE de Anchieta</strong> </a>está com <strong>24 vagas de emprego</strong> disponíveis nesta segunda-feira, 4 de maio de 2026. As oportunidades cobrem desde funções na construção civil e no setor industrial até postos na hotelaria e no comércio — e parte delas não exige experiência anterior. Moradores de <strong>Guarapari</strong> e <strong>Piúma</strong> também podem se candidatar a diversas posições. O atendimento é presencial, das 8h às 17h, na Casa do Cidadão, no Centro de Anchieta.</p>\n<h2>Quais vagas estão abertas no SINE Anchieta hoje?</h2>\n<p>O painel desta semana reúne funções variadas. Confira o levantamento por setor:</p>\n<h3>Construção Civil</h3>\n<ul>\n<li><strong>Armador</strong> — vagas na BR de Anchieta e em Guarapari (ensino fundamental + experiência em CTPS)</li>\n<li><strong>Servente de Obras</strong> — BR de Anchieta (ensino fundamental + experiência em CTPS)</li>\n<li><strong>Carpinteiro</strong> — BR de Anchieta e em Guarapari (ensino fundamental + experiência em CTPS)</li>\n<li><strong>Ajudante de Obras</strong> — Guarapari (ensino fundamental + experiência em CTPS)</li>\n</ul>\n<h2>Samarco e Indústria</h2>\n<ul>\n<li><strong>Eletromecânico</strong> — Samarco (ensino fundamental + experiência em CTPS)</li>\n<li><strong>Técnico de Manutenção Eletrônica</strong> — Samarco (curso técnico completo + experiência em CTPS)</li>\n<li><strong>Ajudante de Cozinha</strong> — Samarco (ensino médio + experiência em CTPS)</li>\n</ul>\n<h3>Hotelaria e Alimentação (UBU — sem experiência exigida)</h3>\n<ul>\n<li><strong>Camareira</strong> — Hotel em UBU <em>(não exige experiência)</em></li>\n<li><strong>Cozinheiro(a) de Hotel</strong> — UBU <em>(não exige experiência)</em></li>\n<li><strong>Sushiman</strong> — Anchieta (experiência na função)</li>\n</ul>\n<h3>Comércio e Serviços</h3>\n<ul>\n<li><strong>Açougueiro</strong> — Guarapari (ensino fundamental + experiência em CTPS)</li>\n<li><strong>Atendente Comercial</strong> — Guarapari, clínica odontológica (ensino médio)</li>\n<li><strong>Auxiliar de Estoque</strong> — Guarapari (ensino fundamental, sem experiência)</li>\n<li><strong>Auxiliar de Limpeza</strong> — Anchieta <em>(não exige experiência)</em></li>\n</ul>\n<h3>Área Técnica e Outros</h3>\n<ul>\n<li><strong>Nutricionista</strong> — Área da SubSea7 (ensino superior, sem experiência em CTPS)</li>\n<li><strong>Ajudante em Energia Solar e Segurança Eletrônica</strong> — Anchieta <em>(não exige experiência)</em></li>\n</ul>\n<h2>Quem pode se candidatar?</h2>\n<p>Cada vaga tem critérios de residência definidos pelo empregador. Veja o mapa de elegibilidade:</p>\n<div class=\"tabela\"><table><thead><tr><th>Município de Moradia</th><th>Pode se candidatar a vagas em</th></tr></thead><tbody><tr><td>Anchieta</td><td>Anchieta, Guarapari e Piúma</td></tr><tr><td>Guarapari</td><td>Guarapari, Anchieta e Piúma</td></tr><tr><td>Piúma</td><td>Anchieta, Guarapari e Piúma</td></tr></tbody></table></div>\n<p>Iá! Vale a pena reparar nisso antes de ir até o SINE — cada empregador define de onde o candidato pode ser. Quem não se enquadra no critério de residência não é encaminhado, mesmo que tenha toda a documentação.</p>\n<h2>Como se candidatar: passo a passo</h2>\n<p>Chegar sem documento é palha — e já aconteceu com muita gente que perdeu a vaga por isso. O <strong>SINE Anchieta</strong> é bem claro: sem a documentação completa, não tem atendimento. Separe tudo antes de sair de casa:</p>\n<ol>\n<li><strong>RG e CPF ou CNH</strong></li>\n<li><strong>Comprovante de residência</strong> (em seu nome, contrato de aluguel ou comprovação de vínculo com o titular)</li>\n<li><strong>Carteira de Trabalho</strong> (física ou digital)</li>\n<li><strong>Cartão da Família (ESF)</strong></li>\n<li><strong>Certificado de cursos</strong> (quando a vaga exigir)</li>\n<li><strong>Currículo atualizado com foto</strong>, com número do PIS e destinado à vaga específica</li>\n<li><strong>Declaração de matrícula escolar</strong> (quando aplicável)</li>\n</ol>\n<h2>Onde fica e como entrar em contato</h2>\n<p>O <strong>SINE de Anchieta</strong> funciona na <strong>Casa do Cidadão</strong>, na Av. Marechal Deodoro da Fonseca, 767, Centro de Anchieta — ES, segundo a página oficial da prefeitura.</p>\n<ul>\n<li>📞 <strong>Vagas e WhatsApp:</strong> (28) 99254-7621</li>\n<li>📞 <strong>Seguro-desemprego:</strong> (28) 99278-4821</li>\n<li>📧 <strong>E-mail:</strong> <a href=\"mailto:anchieta@sine.es.gov.br\">anchieta@sine.es.gov.br</a></li>\n<li>🕗 <strong>Atendimento:</strong> segunda a sexta, das 8h às 17h</li>\n</ul>\n<p>Vale lembrar: as vagas podem ser preenchidas ou alteradas sem aviso prévio. Se você mora em <strong>Guarapari</strong> e ainda não sabe que pode usar o SINE de Anchieta, esse é um detalhe que faz diferença — conforme o <a href=\"https://portal.redevix.com/vagas-de-emprego-no-sine-es/\" target=\"_blank\" rel=\"noopener\">Guia completo do SINE ES</a>, moradores de Guarapari são atendidos pela unidade de Anchieta e têm acesso a um dos mercados de trabalho mais aquecidos do litoral sul.</p>\n<h2>Por que o mercado de trabalho em Anchieta segue em alta?</h2>\n<p>A presença de grandes empresas como a <strong>Samarco</strong> e a <strong>SubSea7</strong> na região do litoral sul do Espírito Santo mantém a demanda por trabalhadores qualificados acima da média estadual — especialmente nas áreas de eletromecânica, manutenção e apoio industrial. Ao mesmo tempo, o setor de hotelaria em localidades como <strong>UBU</strong> segue abrindo postos que não exigem experiência, o que representa uma porta de entrada real para quem está tentando a primeira colocação formal.</p>\n<p>Segundo dados do <a href=\"https://www.gov.br/trabalho-e-emprego/pt-br\" target=\"_blank\" rel=\"noopener\">Ministério do Trabalho e Emprego</a>, o SINE (Sistema Nacional de Emprego) é o principal canal público de intermediação de mão de obra no Brasil, e funciona de forma integrada com o Cadastro Geral de Empregados e Desempregados (CAGED).</p>\n<h2>Perguntas frequentes (FAQ)</h2>\n<p><strong>Morador de Guarapari pode se candidatar a vagas no SINE Anchieta?</strong> Sim. Muitas vagas desta semana são abertas para moradores de Guarapari, Anchieta e Piúma. Basta verificar o critério de cada vaga antes de ir ao atendimento.</p>\n<p><strong>As vagas do SINE Anchieta têm cobrança?</strong> Não. O serviço do SINE é totalmente gratuito. Desconfie de qualquer pessoa ou site que peça pagamento para “garantir” uma vaga.</p>\n<p><strong>O que acontece se eu aparecer sem algum documento?</strong> Você não será atendido. O SINE é rígido nesse ponto — e isso vale mesmo que você tenha chegado cedo e esteja dentro do perfil da vaga.</p>\n<p><strong>As vagas da Samarco são para qualquer perfil?</strong> Não. As funções ligadas à Samarco exigem experiência comprovada em CTPS, com nível de escolaridade variando entre ensino fundamental e técnico completo.</p>\n<p><strong>Posso me candidatar por telefone ou WhatsApp?</strong> Para vagas, o contato por WhatsApp pelo número (28) 99254-7621 pode ajudar a tirar dúvidas, mas o encaminhamento formal acontece presencialmente na Casa do Cidadão.</p>\n<h2>Conclusão</h2>\n<p>Com <strong>24 vagas abertas</strong> num único dia, o <strong>SINE Anchieta</strong> entrega o que muita gente no litoral sul do ES estava esperando — e tem espaço tanto para quem tem carteira assinada há anos quanto para quem está começando agora. O segredo é simples: documentação completa, chegar cedo e já saber para qual vaga quer ser encaminhado.</p>\n<p>Para acompanhar as <a href=\"https://portal.redevix.com/sobre/oportunidades-de-emprego/\" target=\"_blank\" rel=\"noopener\">oportunidades de emprego na região</a> e as novidades do litoral sul do Espírito Santo todos os dias, continue no Portal RedeVix.</p>\n<p><em>As vagas podem sofrer alteração sem aviso prévio. Confirme disponibilidade antes de se deslocar.</em></p>\n<p><strong>Fontes consultadas:</strong></p>\n<ul>\n<li><a href=\"https://www.anchieta.es.gov.br/pagina/2087/sine-vagas-de-emprego\" target=\"_blank\" rel=\"noopener\">Prefeitura Municipal de Anchieta — SINE Vagas de Emprego</a></li>\n<li><a href=\"https://setades.es.gov.br/Media/Seadh/Vagas%20de%20Emprego/Anchieta11.pdf\" target=\"_blank\" rel=\"noopener\">SETADES — Listagem Oficial de Vagas SINE Anchieta</a></li>\n<li><a href=\"https://www.gov.br/trabalho-e-emprego/pt-br\" target=\"_blank\" rel=\"noopener\">Ministério do Trabalho e Emprego — SINE</a></li>\n</ul>\n<p><em>Correção em 11/12/2026: o endereço do SINE Anchieta foi atualizado conforme a página oficial da Prefeitura de Anchieta.</em></p>",
-        "faq": [
-            {
-                "q": "Morador de Guarapari pode se candidatar a vagas no SINE Anchieta?",
-                "a": "Sim. Muitas vagas desta semana são abertas para moradores de Guarapari, Anchieta e Piúma. Basta verificar o critério de cada vaga antes de ir ao atendimento."
-            },
-            {
-                "q": "As vagas do SINE Anchieta têm cobrança?",
-                "a": "Não. O serviço do SINE é totalmente gratuito. Desconfie de qualquer pessoa ou site que peça pagamento para “garantir” uma vaga."
-            },
-            {
-                "q": "O que acontece se eu aparecer sem algum documento?",
-                "a": "Você não será atendido. O SINE é rígido nesse ponto — e isso vale mesmo que você tenha chegado cedo e esteja dentro do perfil da vaga."
-            },
-            {
-                "q": "As vagas da Samarco são para qualquer perfil?",
-                "a": "Não. As funções ligadas à Samarco exigem experiência comprovada em CTPS, com nível de escolaridade variando entre ensino fundamental e técnico completo."
-            },
-            {
-                "q": "Posso me candidatar por telefone ou WhatsApp?",
-                "a": "Para vagas, o contato por WhatsApp pelo número (28) 99254-7621 pode ajudar a tirar dúvidas, mas o encaminhamento formal acontece presencialmente na Casa do Cidadão."
-            }
-        ]
+    "conteudo": "<p class=\"aviso-atualizacao\"><strong>Atualização em 11/12/2026:</strong> as inscrições terminaram em 12 de julho de 2026, depois de prorrogadas, e a prova objetiva com redação foi aplicada em 27 de setembro. Pelo cronograma divulgado, as notas começaram a sair a partir de 12 de novembro. Quem não se inscreveu deve acompanhar o próximo edital na <a href=\"https://www.marinha.mil.br/sspm/\" target=\"_blank\" rel=\"noopener\">página do SSPM</a>.</p>\n<h2>Quantas vagas e para quais quadros</h2>\n<p>O CP-CAP/2026 oferece 400 vagas para homens e mulheres com curso técnico de nível médio, divididas em dois quadros. São 375 vagas no Quadro Auxiliar Técnico de Praças (QATP) e 25 no Quadro Técnico Industrial de Praças (QTIP), em mais de 20 especialidades listadas no edital.</p>\n<div class=\"tabela\"><table><thead><tr><th>Quadro</th><th>Vagas</th></tr></thead><tbody><tr><td>Quadro Auxiliar Técnico de Praças (QATP)</td><td>375</td></tr><tr><td>Quadro Técnico Industrial de Praças (QTIP)</td><td>25</td></tr><tr><td><strong>Total</strong></td><td><strong>400</strong></td></tr></tbody></table></div>\n<h2>Quem pode se inscrever</h2>\n<p>O concurso exige curso técnico de nível médio na especialidade escolhida, concluído ou em fase de conclusão conforme o edital. O candidato precisa ter 18 anos completos e menos de 25 anos em 30 de junho de 2027, altura entre 1,54 m e 2 m e condições físicas e psicológicas exigidas para a carreira militar.</p>\n<ul><li>Curso técnico de nível médio na área da especialidade</li><li>Idade: 18 anos completos e menos de 25 anos em 30/06/2027</li><li>Altura mínima de 1,54 m e máxima de 2 m</li><li>Aptidão nas etapas de saúde, física e psicológica</li></ul>\n<h2>Como funciona a seleção</h2>\n<p>A primeira etapa é uma prova escrita de 4 horas, com 50 questões objetivas sobre a habilitação técnica e uma redação de 15 a 30 linhas. Os classificados passam por verificação de documentos, inspeção de saúde, teste de aptidão física, avaliação psicológica e, por fim, pelo resultado final da seleção.</p>\n<p>No teste físico, a corrida é de 2.400 metros, com tempo máximo de 16 minutos para homens e 17 minutos para mulheres. Os aprovados fazem o Curso de Formação de Cabo no Centro de Instrução Almirante Alexandrino (CIAA), no Rio de Janeiro.</p>\n<h2>Calendário do CP-CAP/2026</h2>\n<p>As inscrições abriram em 28 de maio e, depois de prorrogadas, terminaram em 12 de julho de 2026. A prova objetiva e a redação foram aplicadas em 27 de setembro, o gabarito preliminar saiu em 29 de setembro e a divulgação das notas começou a partir de 12 de novembro de 2026.</p>\n<div class=\"tabela\"><table><thead><tr><th>Etapa</th><th>Data</th></tr></thead><tbody><tr><td>Inscrições</td><td>28/05 a 12/07/2026 (prorrogadas; o prazo original era 28/06)</td></tr><tr><td>Taxa de inscrição</td><td>R$ 75, com pagamento até 13/07/2026</td></tr><tr><td>Prova objetiva e redação</td><td>27/09/2026</td></tr><tr><td>Gabarito preliminar</td><td>29/09/2026</td></tr><tr><td>Notas da prova objetiva</td><td>A partir de 12/11/2026</td></tr><tr><td>Etapa curricular do curso</td><td>A partir de 21/06/2027</td></tr></tbody></table></div>\n<h2>Como acompanhar e se preparar para o próximo concurso</h2>\n<p>Convocações, resultados e novos editais da Marinha saem na página do Serviço de Seleção do Pessoal da Marinha (SSPM) e na Seção 3 do Diário Oficial da União. Quem pretende disputar a próxima edição deve concluir o curso técnico, acompanhar a faixa de idade e começar o preparo físico com antecedência.</p>\n<ul><li>Estude provas anteriores da sua especialidade técnica.</li><li>Treine a corrida de 2.400 metros dentro do tempo exigido.</li><li>Organize documentos e certificados do curso técnico antes do edital.</li></ul>\n<h2>Perguntas frequentes</h2>\n<h3>Ainda dá para se inscrever no CP-CAP/2026?</h3>\n<p>Não. As inscrições terminaram em 12 de julho de 2026. O próximo edital deve ser acompanhado no site do SSPM.</p>\n<h3>Precisa ter experiência profissional?</h3>\n<p>O edital exige curso técnico de nível médio na especialidade; a seleção é feita por prova e demais etapas.</p>\n<h3>Onde é o curso de formação?</h3>\n<p>No Centro de Instrução Almirante Alexandrino (CIAA), no Rio de Janeiro.</p>\n<h3>Qual é o limite de idade?</h3>\n<p>Ter 18 anos completos e menos de 25 anos em 30 de junho de 2027.</p>\n<p><strong>Fontes:</strong> <a href=\"https://www.marinha.mil.br/sspm/\" target=\"_blank\" rel=\"noopener\">Serviço de Seleção do Pessoal da Marinha (SSPM)</a>; <a href=\"https://acritica.net/geral/marinha-prorroga-inscricoes-concurso-400-vagas-nivel-tecnico/\" target=\"_blank\" rel=\"noopener\">A Crítica</a>; <a href=\"https://www.acheconcursos.com.br/noticias/concurso-marinha-auxiliar-de-pracas-2026-veja-gabaritos-das-provas-93577\" target=\"_blank\" rel=\"noopener\">Ache Concursos</a>; <a href=\"https://blog.grancursosonline.com.br/concurso-marinha-cp-cap/\" target=\"_blank\" rel=\"noopener\">Gran Cursos</a>.</p>",
+    "faq": [
+      {
+        "q": "Ainda dá para se inscrever no CP-CAP/2026?",
+        "a": "Não. As inscrições terminaram em 12 de julho de 2026. O próximo edital deve ser acompanhado no site do SSPM."
+      },
+      {
+        "q": "Precisa ter experiência profissional?",
+        "a": "O edital exige curso técnico de nível médio na especialidade; a seleção é feita por prova e demais etapas."
+      },
+      {
+        "q": "Onde é o curso de formação?",
+        "a": "No Centro de Instrução Almirante Alexandrino (CIAA), no Rio de Janeiro."
+      },
+      {
+        "q": "Qual é o limite de idade?",
+        "a": "Ter 18 anos completos e menos de 25 anos em 30 de junho de 2027."
+      }
+    ],
+    "tipo": "noticia",
+    "dataline": "RIO DE JANEIRO (RJ) —",
+    "resumo": [
+      "O concurso CP-CAP/2026 oferece 400 vagas: 375 no QATP e 25 no QTIP, para quem tem curso técnico de nível médio.",
+      "As inscrições foram até 12 de julho de 2026, com taxa de R$ 75, e a prova foi aplicada em 27 de setembro.",
+      "Idade: 18 anos completos e menos de 25 em 30 de junho de 2027. Altura entre 1,54 m e 2 m."
+    ],
+    "lead": "A Marinha do Brasil oferece 400 vagas para quem tem curso técnico de nível médio no Concurso Público de Admissão ao Curso de Formação para Ingresso no Corpo Auxiliar de Praças (CP-CAP/2026). As vagas são para os quadros Auxiliar Técnico de Praças (QATP) e Técnico Industrial de Praças (QTIP), e os aprovados fazem o curso de formação de cabo no Rio de Janeiro.",
+    "fontes": [
+      "https://www.marinha.mil.br/sspm/",
+      "https://acritica.net/geral/marinha-prorroga-inscricoes-concurso-400-vagas-nivel-tecnico/",
+      "https://www.acheconcursos.com.br/noticias/concurso-marinha-auxiliar-de-pracas-2026-veja-gabaritos-das-provas-93577",
+      "https://blog.grancursosonline.com.br/concurso-marinha-cp-cap/"
+    ],
+    "autor": "raimundo-oliveira"
+  },
+  {
+    "id_wp": 55,
+    "slug": "sine-anchieta-hoje-04-05",
+    "titulo": "SINE Anchieta hoje (04/05): 24 vagas abertas em construção civil, Samarco e hotelaria para moradores do litoral sul do ES",
+    "linha_fina": "A lista de 4 de maio de 2026 tinha vagas para moradores de Anchieta, Guarapari e Piúma, e várias funções não exigiam experiência.",
+    "categoria": "sine-anchieta-es",
+    "publicado": "2026-05-04T19:39:19-03:00",
+    "atualizado": "2026-12-11T19:45:00-03:00",
+    "imagem": {
+      "src": "/img/posts/sine-anchieta-hoje-04-05-1200.webp",
+      "src_640": "/img/posts/sine-anchieta-hoje-04-05-640.webp",
+      "largura": 1200,
+      "altura": 675,
+      "alt": "Domine Vagas de emprego no sine anchieta com estas técnicas validadas e resultados reais"
     },
-    {
-        "id_wp": 44,
-        "slug": "vagas-de-emprego-no-sine-anchieta",
-        "titulo": "Vagas de emprego no SINE Anchieta: como funciona e como se candidatar",
-        "linha_fina": "Guia com o endereço oficial, o horário, os documentos exigidos e o passo a passo para ser encaminhado a uma vaga no SINE Anchieta.",
-        "categoria": "sine-anchieta-es",
-        "publicado": "2026-04-28T22:14:44-03:00",
-        "atualizado": "2026-12-11T19:30:00-03:00",
-        "imagem": {
-            "src": "/img/posts/vagas-de-emprego-no-sine-anchieta-1200.webp",
-            "src_640": "/img/posts/vagas-de-emprego-no-sine-anchieta-640.webp",
-            "largura": 1200,
-            "altura": 675,
-            "alt": "Domine Vagas de emprego no sine anchieta com estas técnicas validadas e resultados reais"
-        },
-        "conteudo": "<h2>O que é o SINE Anchieta e quem pode usar</h2>\n<p>O SINE Anchieta é o posto público de intermediação de emprego da Prefeitura de Anchieta, no Espírito Santo. Ele funciona na Casa do Cidadão, no Centro, e encaminha candidatos para vagas de empresas da região. Cada vaga define de quais cidades o candidato pode ser, como Anchieta, Piúma, Guarapari ou Iconha.</p>\n<p>O serviço é gratuito. A prefeitura publica a lista de vagas na <a href=\"https://www.anchieta.es.gov.br/pagina/2087/sine-vagas-de-emprego\" target=\"_blank\" rel=\"noopener\">página oficial do SINE Anchieta</a>, com cargo, número de vagas, escolaridade, experiência exigida e cidades de moradia aceitas.</p>\n<h2>Como ler a lista de vagas do SINE Anchieta</h2>\n<p>Cada linha da lista oficial traz o cargo, a cidade de trabalho, a escolaridade, se a vaga exige experiência registrada na carteira de trabalho (CTPS) e as cidades de moradia aceitas. Também aparecem a quantidade de vagas e o limite de encaminhamentos, chamado de limite de cartas.</p>\n<div class=\"tabela\"><table><thead><tr><th>Campo da lista</th><th>O que significa</th></tr></thead><tbody>\n<tr><td>Ocupação</td><td>Cargo oferecido e local de trabalho (por exemplo, Anchieta, Piúma ou Iconha)</td></tr>\n<tr><td>Escolaridade e experiência</td><td>Nível de estudo exigido e se é preciso experiência registrada em CTPS</td></tr>\n<tr><td>Vaga para moradores de</td><td>Cidades onde o candidato precisa morar para ser encaminhado</td></tr>\n<tr><td>Vagas</td><td>Quantas pessoas a empresa vai contratar</td></tr>\n<tr><td>Limite de cartas</td><td>Quantos candidatos o SINE pode encaminhar para aquela vaga</td></tr>\n<tr><td>CBO e código da vaga</td><td>Classificação oficial do cargo e número da vaga no sistema</td></tr>\n</tbody></table></div>\n<h2>Quais documentos levar ao SINE Anchieta</h2>\n<p>O SINE Anchieta só atende quem chega com toda a documentação pedida pela vaga e dentro das exigências do empregador. A prefeitura pede currículo atualizado com foto e os certificados de cursos quando a vaga exigir. Sem os documentos completos, o candidato não é encaminhado, mesmo que chegue cedo.</p>\n<ul>\n<li>Documento de identidade com foto e CPF</li>\n<li>Carteira de trabalho, física ou digital</li>\n<li>Comprovante de residência, para conferir a cidade de moradia</li>\n<li>Currículo atualizado com foto</li>\n<li>Certificados de cursos, quando pedidos na descrição da vaga</li>\n</ul>\n<h2>Passo a passo para se candidatar</h2>\n<p>A candidatura é presencial. Primeiro, confira na lista oficial se você mora em uma das cidades aceitas e se tem a escolaridade e a experiência pedidas. Depois, vá à Casa do Cidadão com os documentos, das 8h às 17h, e peça o encaminhamento para a vaga escolhida.</p>\n<ol>\n<li>Abra a <a href=\"https://www.anchieta.es.gov.br/pagina/2087/sine-vagas-de-emprego\" target=\"_blank\" rel=\"noopener\">lista oficial de vagas</a> e veja a data da última atualização.</li>\n<li>Escolha vagas compatíveis com a sua cidade de moradia, escolaridade e experiência.</li>\n<li>Separe os documentos e o currículo com foto.</li>\n<li>Vá ao atendimento presencial cedo, porque cada vaga tem limite de encaminhamentos.</li>\n<li>Com a carta de encaminhamento, procure a empresa conforme a orientação do SINE.</li>\n</ol>\n<h2>Endereço, horário e contato</h2>\n<p>O SINE Anchieta fica na Casa do Cidadão, na Av. Marechal Deodoro da Fonseca, 767, Centro de Anchieta (ES). O atendimento é presencial, das 8h às 17h. Para dúvidas sobre vagas, a prefeitura informa o telefone exclusivo (28) 99254-7621. As vagas podem mudar sem aviso prévio.</p>\n<div class=\"tabela\"><table><thead><tr><th>Informação</th><th>Dado oficial</th></tr></thead><tbody>\n<tr><td>Local</td><td>Casa do Cidadão</td></tr>\n<tr><td>Endereço</td><td>Av. Marechal Deodoro da Fonseca, 767, Centro, Anchieta/ES</td></tr>\n<tr><td>Horário</td><td>Atendimento presencial das 8h às 17h</td></tr>\n<tr><td>Telefone exclusivo de vagas</td><td>(28) 99254-7621</td></tr>\n</tbody></table></div>\n<p>Veja também as listas de vagas que já publicamos na seção <a href=\"/categoria/sine-anchieta-es/\">SINE Anchieta ES</a> e o guia <a href=\"/sine-anchieta-es-vagas/\">Vagas SINE Anchieta ES: cargos e como se candidatar</a>.</p>\n<h2>Perguntas frequentes</h2>\n<h3>Morador de Guarapari pode se candidatar no SINE Anchieta?</h3>\n<p>Depende da vaga. Cada vaga informa as cidades de moradia aceitas, e várias incluem Guarapari. Confira essa linha na lista oficial antes de ir.</p>\n<h3>Precisa pagar alguma coisa?</h3>\n<p>Não. O atendimento do SINE é gratuito. Desconfie de quem cobra para garantir vaga.</p>\n<h3>Dá para se candidatar pela internet?</h3>\n<p>Não. Segundo a prefeitura, o atendimento para encaminhamento é presencial, das 8h às 17h.</p>\n<h3>O que é o limite de cartas?</h3>\n<p>É o número máximo de candidatos que o SINE pode encaminhar para uma vaga. Quando o limite acaba, a vaga deixa de receber encaminhamentos.</p>\n<p><strong>Fonte:</strong> <a href=\"https://www.anchieta.es.gov.br/pagina/2087/sine-vagas-de-emprego\" target=\"_blank\" rel=\"noopener\">Prefeitura Municipal de Anchieta — SINE: vagas de emprego</a> (página consultada em 11 de dezembro de 2026).</p>",
-        "faq": [
-            {
-                "q": "Morador de Guarapari pode se candidatar no SINE Anchieta?",
-                "a": "Depende da vaga. Cada vaga informa as cidades de moradia aceitas, e várias incluem Guarapari. Confira essa linha na lista oficial antes de ir."
-            },
-            {
-                "q": "Precisa pagar alguma coisa?",
-                "a": "Não. O atendimento do SINE é gratuito. Desconfie de quem cobra para garantir vaga."
-            },
-            {
-                "q": "Dá para se candidatar pela internet?",
-                "a": "Não. Segundo a prefeitura, o atendimento para encaminhamento é presencial, das 8h às 17h."
-            },
-            {
-                "q": "O que é o limite de cartas?",
-                "a": "É o número máximo de candidatos que o SINE pode encaminhar para uma vaga. Quando o limite acaba, a vaga deixa de receber encaminhamentos."
-            }
-        ]
-    }
+    "conteudo": "<p class=\"aviso-atualizacao\"><strong>Atualização em 11/12/2026:</strong> esta matéria registra a lista de 4 de maio, que não está mais em vigor. Para os cargos abertos agora, veja a <a href=\"/sine-anchieta-es-vagas/\">lista atualizada de vagas do SINE Anchieta</a>.</p>\n<h2>Quais vagas o SINE Anchieta ofereceu em 4 de maio</h2>\n<p>A lista de 4 de maio dividia as vagas em cinco grupos: construção civil, Samarco e indústria, hotelaria em Ubu, comércio e serviços, e área técnica. A maior parte pedia ensino fundamental e experiência registrada em carteira, mas a hotelaria em Ubu e algumas funções de serviço aceitavam candidatos sem experiência.</p>\n<h3>Construção civil</h3>\n<ul><li><strong>Armador</strong>, na BR em Anchieta e em Guarapari: fundamental e experiência em CTPS</li><li><strong>Servente de obras</strong>, na BR em Anchieta: fundamental e experiência em CTPS</li><li><strong>Carpinteiro</strong>, na BR em Anchieta e em Guarapari: fundamental e experiência em CTPS</li><li><strong>Ajudante de obras</strong>, em Guarapari: fundamental e experiência em CTPS</li></ul>\n<h3>Samarco e indústria</h3>\n<ul><li><strong>Eletromecânico</strong>, Samarco: fundamental e experiência em CTPS</li><li><strong>Técnico de manutenção eletrônica</strong>, Samarco: curso técnico e experiência em CTPS</li><li><strong>Ajudante de cozinha</strong>, Samarco: ensino médio e experiência em CTPS</li></ul>\n<h3>Hotelaria e alimentação</h3>\n<ul><li><strong>Camareira</strong>, hotel em Ubu: não exigia experiência</li><li><strong>Cozinheiro(a) de hotel</strong>, Ubu: não exigia experiência</li><li><strong>Sushiman</strong>, Anchieta: experiência na função</li></ul>\n<h3>Comércio e serviços</h3>\n<ul><li><strong>Açougueiro</strong>, Guarapari: fundamental e experiência em CTPS</li><li><strong>Atendente comercial</strong>, clínica odontológica em Guarapari: ensino médio</li><li><strong>Auxiliar de estoque</strong>, Guarapari: fundamental, sem experiência</li><li><strong>Auxiliar de limpeza</strong>, Anchieta: não exigia experiência</li></ul>\n<h3>Área técnica e outros</h3>\n<ul><li><strong>Nutricionista</strong>, área da Subsea7: ensino superior, sem experiência em CTPS</li><li><strong>Ajudante em energia solar e segurança eletrônica</strong>, Anchieta: não exigia experiência</li></ul>\n<h2>Quem podia se candidatar</h2>\n<p>Cada empregador definia de quais cidades aceitava candidatos. Na lista de 4 de maio, moradores de Anchieta, Guarapari e Piúma podiam disputar vagas nos três municípios, desde que a vaga escolhida aceitasse a cidade onde moravam. Quem não cumpria esse critério não era encaminhado, mesmo com toda a documentação.</p>\n<div class=\"tabela\"><table><thead><tr><th>Cidade de moradia</th><th>Podia se candidatar a vagas em</th></tr></thead><tbody><tr><td>Anchieta</td><td>Anchieta, Guarapari e Piúma</td></tr><tr><td>Guarapari</td><td>Guarapari, Anchieta e Piúma</td></tr><tr><td>Piúma</td><td>Anchieta, Guarapari e Piúma</td></tr></tbody></table></div>\n<h2>Documentos exigidos pelo SINE Anchieta</h2>\n<p>O SINE Anchieta só atende quem chega com toda a documentação pedida pela vaga. Na lista de maio, a orientação incluía documento com foto e CPF, comprovante de residência, carteira de trabalho, cartão da família (ESF), certificados quando exigidos e currículo atualizado com foto e número do PIS, destinado à vaga escolhida.</p>\n<ol><li>RG e CPF ou CNH</li><li>Comprovante de residência em seu nome, contrato de aluguel ou comprovação de vínculo com o titular</li><li>Carteira de trabalho, física ou digital</li><li>Cartão da Família (ESF)</li><li>Certificados de cursos, quando a vaga exigir</li><li>Currículo atualizado com foto e número do PIS</li><li>Declaração de matrícula escolar, quando aplicável</li></ol>\n<h2>Onde fica o SINE Anchieta</h2>\n<p>O SINE Anchieta funciona na Casa do Cidadão, na Av. Marechal Deodoro da Fonseca, 767, Centro de Anchieta (ES), segundo a página oficial da prefeitura. O atendimento é presencial, de segunda a sexta, das 8h às 17h, e o telefone exclusivo para vagas é (28) 99254-7621, que também atende por WhatsApp.</p>\n<h2>Por que Anchieta concentra vagas na indústria</h2>\n<p>A unidade da Samarco em Ubu, em Anchieta, e empresas que prestam serviço à indústria e ao setor de óleo e gás, como a Subsea7, geram procura por eletromecânicos, técnicos de manutenção e apoio operacional. Ao mesmo tempo, a hotelaria de Ubu abre vagas de entrada que não exigem experiência.</p>\n<p>Para quem mora em Guarapari, o detalhe importa: muitas vagas do SINE Anchieta aceitam moradores do município vizinho. O <a href=\"https://portal.redevix.com/vagas-de-emprego-no-sine-es/\" target=\"_blank\" rel=\"noopener\">guia completo do SINE ES no Portal Rede Vix</a> explica como funcionam as demais unidades do estado.</p>\n<h2>Perguntas frequentes</h2>\n<h3>Morador de Guarapari podia se candidatar às vagas de 4 de maio?</h3>\n<p>Sim. Muitas vagas daquela lista aceitavam moradores de Guarapari, Anchieta e Piúma. O critério variava conforme a vaga.</p>\n<h3>As vagas do SINE Anchieta têm cobrança?</h3>\n<p>Não. O serviço do SINE é gratuito. Desconfie de quem pede pagamento para garantir uma vaga.</p>\n<h3>O que acontece se eu for sem algum documento?</h3>\n<p>Você não é atendido. A regra vale mesmo para quem chega cedo e tem o perfil da vaga.</p>\n<h3>Posso me candidatar por telefone ou WhatsApp?</h3>\n<p>O telefone (28) 99254-7621 ajuda a tirar dúvidas, mas o encaminhamento é feito presencialmente na Casa do Cidadão.</p>\n<p><strong>Fontes:</strong> <a href=\"https://www.anchieta.es.gov.br/pagina/2087/sine-vagas-de-emprego\" target=\"_blank\" rel=\"noopener\">Prefeitura de Anchieta — SINE: vagas de emprego</a>; <a href=\"https://setades.es.gov.br/Media/Seadh/Vagas%20de%20Emprego/Anchieta11.pdf\" target=\"_blank\" rel=\"noopener\">SETADES — lista oficial de vagas do SINE Anchieta</a>; <a href=\"https://www.gov.br/trabalho-e-emprego/pt-br\" target=\"_blank\" rel=\"noopener\">Ministério do Trabalho e Emprego</a>.</p>\n<p><em>Correção em 11/12/2026: o endereço do SINE Anchieta foi atualizado conforme a página oficial da Prefeitura de Anchieta.</em></p>",
+    "faq": [
+      {
+        "q": "Morador de Guarapari podia se candidatar às vagas de 4 de maio?",
+        "a": "Sim. Muitas vagas daquela lista aceitavam moradores de Guarapari, Anchieta e Piúma. O critério variava conforme a vaga."
+      },
+      {
+        "q": "As vagas do SINE Anchieta têm cobrança?",
+        "a": "Não. O serviço do SINE é gratuito. Desconfie de quem pede pagamento para garantir uma vaga."
+      },
+      {
+        "q": "O que acontece se eu for sem algum documento?",
+        "a": "Você não é atendido. A regra vale mesmo para quem chega cedo e tem o perfil da vaga."
+      },
+      {
+        "q": "Posso me candidatar por telefone ou WhatsApp?",
+        "a": "O telefone (28) 99254-7621 ajuda a tirar dúvidas, mas o encaminhamento é feito presencialmente na Casa do Cidadão."
+      }
+    ],
+    "tipo": "noticia",
+    "dataline": "ANCHIETA (ES) —",
+    "resumo": [
+      "A lista do SINE Anchieta de 4 de maio de 2026 reunia 24 vagas em construção civil, Samarco, hotelaria e comércio.",
+      "Camareira, cozinheiro de hotel, auxiliar de limpeza e ajudante em energia solar não exigiam experiência.",
+      "Esta lista é de maio. Os cargos abertos agora estão na lista atualizada do SINE Anchieta."
+    ],
+    "lead": "O SINE de Anchieta divulgou na segunda-feira, 4 de maio de 2026, uma lista com 24 vagas de emprego para quem mora em Anchieta, Guarapari e Piúma. As oportunidades iam da construção civil e da indústria, com funções na Samarco, até a hotelaria em Ubu e o comércio, e parte delas não exigia experiência anterior.",
+    "fontes": [
+      "https://www.anchieta.es.gov.br/pagina/2087/sine-vagas-de-emprego",
+      "https://setades.es.gov.br/Media/Seadh/Vagas%20de%20Emprego/Anchieta11.pdf"
+    ],
+    "autor": "raimundo-oliveira"
+  },
+  {
+    "id_wp": 44,
+    "slug": "vagas-de-emprego-no-sine-anchieta",
+    "titulo": "Vagas de emprego no SINE Anchieta: como funciona e como se candidatar",
+    "linha_fina": "Guia com o endereço oficial, o horário, os documentos exigidos e o passo a passo para ser encaminhado a uma vaga no SINE Anchieta.",
+    "categoria": "sine-anchieta-es",
+    "publicado": "2026-04-28T22:14:44-03:00",
+    "atualizado": "2026-12-11T19:45:00-03:00",
+    "imagem": {
+      "src": "/img/posts/vagas-de-emprego-no-sine-anchieta-1200.webp",
+      "src_640": "/img/posts/vagas-de-emprego-no-sine-anchieta-640.webp",
+      "largura": 1200,
+      "altura": 675,
+      "alt": "Domine Vagas de emprego no sine anchieta com estas técnicas validadas e resultados reais"
+    },
+    "conteudo": "<h2>O que é o SINE Anchieta e quem pode usar</h2>\n<p>O SINE Anchieta é o posto público de intermediação de emprego da Prefeitura de Anchieta, no Espírito Santo. Ele funciona na Casa do Cidadão, no Centro, e encaminha candidatos para vagas de empresas da região. Cada vaga define de quais cidades o candidato pode ser, como Anchieta, Piúma, Guarapari ou Iconha.</p>\n<p>O serviço é gratuito. A prefeitura publica a lista de vagas na <a href=\"https://www.anchieta.es.gov.br/pagina/2087/sine-vagas-de-emprego\" target=\"_blank\" rel=\"noopener\">página oficial do SINE Anchieta</a>, com cargo, número de vagas, escolaridade, experiência exigida e cidades de moradia aceitas.</p>\n<h2>Como ler a lista de vagas do SINE Anchieta</h2>\n<p>Cada linha da lista oficial traz o cargo, a cidade de trabalho, a escolaridade, se a vaga exige experiência registrada na carteira de trabalho (CTPS) e as cidades de moradia aceitas. Também aparecem a quantidade de vagas e o limite de encaminhamentos, chamado de limite de cartas.</p>\n<div class=\"tabela\"><table><thead><tr><th>Campo da lista</th><th>O que significa</th></tr></thead><tbody>\n<tr><td>Ocupação</td><td>Cargo oferecido e local de trabalho (por exemplo, Anchieta, Piúma ou Iconha)</td></tr>\n<tr><td>Escolaridade e experiência</td><td>Nível de estudo exigido e se é preciso experiência registrada em CTPS</td></tr>\n<tr><td>Vaga para moradores de</td><td>Cidades onde o candidato precisa morar para ser encaminhado</td></tr>\n<tr><td>Vagas</td><td>Quantas pessoas a empresa vai contratar</td></tr>\n<tr><td>Limite de cartas</td><td>Quantos candidatos o SINE pode encaminhar para aquela vaga</td></tr>\n<tr><td>CBO e código da vaga</td><td>Classificação oficial do cargo e número da vaga no sistema</td></tr>\n</tbody></table></div>\n<h2>Quais documentos levar ao SINE Anchieta</h2>\n<p>O SINE Anchieta só atende quem chega com toda a documentação pedida pela vaga e dentro das exigências do empregador. A prefeitura pede currículo atualizado com foto e os certificados de cursos quando a vaga exigir. Sem os documentos completos, o candidato não é encaminhado, mesmo que chegue cedo.</p>\n<ul>\n<li>Documento de identidade com foto e CPF</li>\n<li>Carteira de trabalho, física ou digital</li>\n<li>Comprovante de residência, para conferir a cidade de moradia</li>\n<li>Currículo atualizado com foto</li>\n<li>Certificados de cursos, quando pedidos na descrição da vaga</li>\n</ul>\n<h2>Passo a passo para se candidatar</h2>\n<p>A candidatura é presencial. Primeiro, confira na lista oficial se você mora em uma das cidades aceitas e se tem a escolaridade e a experiência pedidas. Depois, vá à Casa do Cidadão com os documentos, das 8h às 17h, e peça o encaminhamento para a vaga escolhida.</p>\n<ol>\n<li>Abra a <a href=\"https://www.anchieta.es.gov.br/pagina/2087/sine-vagas-de-emprego\" target=\"_blank\" rel=\"noopener\">lista oficial de vagas</a> e veja a data da última atualização.</li>\n<li>Escolha vagas compatíveis com a sua cidade de moradia, escolaridade e experiência.</li>\n<li>Separe os documentos e o currículo com foto.</li>\n<li>Vá ao atendimento presencial cedo, porque cada vaga tem limite de encaminhamentos.</li>\n<li>Com a carta de encaminhamento, procure a empresa conforme a orientação do SINE.</li>\n</ol>\n<h2>Endereço, horário e contato</h2>\n<p>O SINE Anchieta fica na Casa do Cidadão, na Av. Marechal Deodoro da Fonseca, 767, Centro de Anchieta (ES). O atendimento é presencial, das 8h às 17h. Para dúvidas sobre vagas, a prefeitura informa o telefone exclusivo (28) 99254-7621. As vagas podem mudar sem aviso prévio.</p>\n<div class=\"tabela\"><table><thead><tr><th>Informação</th><th>Dado oficial</th></tr></thead><tbody>\n<tr><td>Local</td><td>Casa do Cidadão</td></tr>\n<tr><td>Endereço</td><td>Av. Marechal Deodoro da Fonseca, 767, Centro, Anchieta/ES</td></tr>\n<tr><td>Horário</td><td>Atendimento presencial das 8h às 17h</td></tr>\n<tr><td>Telefone exclusivo de vagas</td><td>(28) 99254-7621</td></tr>\n</tbody></table></div>\n<h2>Perguntas frequentes</h2>\n<h3>Morador de Guarapari pode se candidatar no SINE Anchieta?</h3>\n<p>Depende da vaga. Cada vaga informa as cidades de moradia aceitas, e várias incluem Guarapari. Confira essa linha na lista oficial antes de ir.</p>\n<h3>Precisa pagar alguma coisa?</h3>\n<p>Não. O atendimento do SINE é gratuito. Desconfie de quem cobra para garantir vaga.</p>\n<h3>Dá para se candidatar pela internet?</h3>\n<p>Não. Segundo a prefeitura, o atendimento para encaminhamento é presencial, das 8h às 17h.</p>\n<h3>O que é o limite de cartas?</h3>\n<p>É o número máximo de candidatos que o SINE pode encaminhar para uma vaga. Quando o limite acaba, a vaga deixa de receber encaminhamentos.</p>\n<p><strong>Fonte:</strong> <a href=\"https://www.anchieta.es.gov.br/pagina/2087/sine-vagas-de-emprego\" target=\"_blank\" rel=\"noopener\">Prefeitura Municipal de Anchieta — SINE: vagas de emprego</a> (página consultada em 11 de dezembro de 2026).</p>",
+    "faq": [
+      {
+        "q": "Morador de Guarapari pode se candidatar no SINE Anchieta?",
+        "a": "Depende da vaga. Cada vaga informa as cidades de moradia aceitas, e várias incluem Guarapari. Confira essa linha na lista oficial antes de ir."
+      },
+      {
+        "q": "Precisa pagar alguma coisa?",
+        "a": "Não. O atendimento do SINE é gratuito. Desconfie de quem cobra para garantir vaga."
+      },
+      {
+        "q": "Dá para se candidatar pela internet?",
+        "a": "Não. Segundo a prefeitura, o atendimento para encaminhamento é presencial, das 8h às 17h."
+      },
+      {
+        "q": "O que é o limite de cartas?",
+        "a": "É o número máximo de candidatos que o SINE pode encaminhar para uma vaga. Quando o limite acaba, a vaga deixa de receber encaminhamentos."
+      }
+    ],
+    "tipo": "guia",
+    "resumo": [
+      "O SINE Anchieta encaminha candidatos de graça e só no atendimento presencial da Casa do Cidadão, das 8h às 17h.",
+      "Cada vaga define escolaridade, experiência e de quais cidades o candidato pode ser.",
+      "Quem chega sem toda a documentação pedida pela vaga não é atendido."
+    ],
+    "introducao": "<p>Quem procura emprego no litoral sul do Espírito Santo costuma ter a mesma dúvida: como funciona o SINE Anchieta e o que fazer para ser encaminhado a uma vaga. Este guia explica a lista oficial campo por campo, os documentos e o passo a passo do atendimento.</p><p>Para ver os cargos abertos agora, consulte a <a href=\"/sine-anchieta-es-vagas/\">lista atualizada de vagas do SINE Anchieta</a>.</p>",
+    "fontes": [
+      "https://www.anchieta.es.gov.br/pagina/2087/sine-vagas-de-emprego"
+    ],
+    "autor": "raimundo-oliveira"
+  }
 ]

@@ -19,6 +19,8 @@ $paginas = json_decode(file_get_contents("$R/data/paginas.json"), true, 512, JSO
 $categorias = json_decode(file_get_contents("$R/data/categorias.json"), true, 512, JSON_THROW_ON_ERROR);
 $seo = is_file("$R/data/seo.json") ? json_decode(file_get_contents("$R/data/seo.json"), true, 512, JSON_THROW_ON_ERROR) : [];
 $catPorSlug = array_column($categorias, null, 'slug');
+$autores = array_column(json_decode(file_get_contents("$R/data/autores.json"), true, 512, JSON_THROW_ON_ERROR), null, 'slug');
+$maisAcessadas = is_file("$R/data/mais-acessadas.json") ? json_decode(file_get_contents("$R/data/mais-acessadas.json"), true) : [];
 $D = rtrim($cfg['dominio'], '/');
 
 usort($posts, fn($a, $b) => strcmp($b['publicado'], $a['publicado']));
@@ -31,8 +33,11 @@ foreach ($posts as &$p) {
     if (isset($o['linha_fina'])) $p['linha_fina'] = $o['linha_fina'];
     if (!empty($o['categoria'])) $p['categoria'] = $o['categoria'];
     $p['url'] = '/' . $p['slug'] . '/';
+    $p['autor'] = $p['autor'] ?? $cfg['autor_padrao'];
+    $p['tipo'] = $p['tipo'] ?? 'guia';
 }
 unset($p);
+$postPorSlug = array_column($posts, null, 'slug');
 
 /* ======================= utilidades ======================= */
 function e(?string $s): string { return htmlspecialchars((string) $s, ENT_QUOTES | ENT_HTML5, 'UTF-8'); }
@@ -194,6 +199,58 @@ function cartao(array $p, bool $destaque = false): string {
         '<p class="meta"><time datetime="' . e(iso($p['publicado'])) . '">' . data_br($p['publicado']) . '</time></p></div></article>';
 }
 
+/** Cartão pequeno da barra lateral: miniatura + título + data */
+function mini(array $p, string $data): string {
+    $img = $p['imagem'] ? '<img src="' . e($p['imagem']['src_640']) . '" width="96" height="54" alt="" loading="lazy" decoding="async">' : '';
+    return '<li class="mini"><a href="' . e($p['url']) . '">' . $img . '<span><strong>' . e($p['titulo']) . '</strong><time datetime="' . e(iso($data)) . '">' . data_br($data) . '</time></span></a></li>';
+}
+
+/** Barra lateral: anúncio (quando houver AdSense), últimas notícias, últimas atualizações e mais acessadas */
+function lateral(string $atual = ''): string {
+    global $posts, $cfg, $postPorSlug, $maisAcessadas;
+    $outros = array_values(array_filter($posts, fn($p) => $p['slug'] !== $atual));
+    $html = '<aside class="lateral" aria-label="Barra lateral">';
+    if ($cfg['adsense_client'] && !empty($cfg['adsense_slots']['lateral'])) {
+        $html .= '<div class="anuncio" aria-label="Publicidade"><p class="anuncio-rot">Publicidade</p><ins class="adsbygoogle" style="display:block" data-ad-client="' . e($cfg['adsense_client']) . '" data-ad-slot="' . e($cfg['adsense_slots']['lateral']) . '" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({});</script></div>';
+    }
+    $noticias = array_slice($outros, 0, 4);
+    if ($noticias) {
+        $html .= '<section class="bloco"><h2>Últimas notícias</h2><ul>';
+        foreach ($noticias as $p) $html .= mini($p, $p['publicado']);
+        $html .= '</ul></section>';
+    }
+    $atual_ = $outros;
+    usort($atual_, fn($a, $b) => strcmp($b['atualizado'], $a['atualizado']));
+    $atual_ = array_slice($atual_, 0, 4);
+    if ($atual_) {
+        $html .= '<section class="bloco"><h2>Últimas atualizações</h2><ul>';
+        foreach ($atual_ as $p) $html .= mini($p, $p['atualizado']);
+        $html .= '</ul></section>';
+    }
+    // "Mais acessadas" só aparece com dados reais (data/mais-acessadas.json, vindo do Analytics)
+    $mais = array_values(array_filter(array_map(fn($s) => $postPorSlug[$s] ?? null, $maisAcessadas), fn($p) => $p && $p['slug'] !== $atual));
+    $titulo = 'Mais acessadas';
+    if (!$mais) { $mais = array_values(array_filter($outros, fn($p) => $p['tipo'] === 'guia')); $titulo = 'Guias essenciais'; }
+    if ($mais) {
+        $html .= '<section class="bloco"><h2>' . $titulo . '</h2><ul>';
+        foreach (array_slice($mais, 0, 4) as $p) $html .= mini($p, $p['atualizado']);
+        $html .= '</ul></section>';
+    }
+    $html .= '<section class="bloco bloco-cta"><h2>Sua empresa está contratando?</h2><p>Divulgue a vaga gratuitamente para candidatos da Grande Vitória e do litoral sul do ES.</p><a class="bt" href="/vagas-de-emprego-atualizada/">Cadastrar vaga</a></section>';
+    return $html . '</aside>';
+}
+
+function pessoa(array $a): array {
+    return ['@type' => 'Person', '@id' => abs_url('/autor/' . $a['slug'] . '/#pessoa'), 'name' => $a['nome'], 'url' => abs_url('/autor/' . $a['slug'] . '/'),
+        'jobTitle' => $a['cargo'], 'email' => $a['email'], 'description' => $a['bio'], 'knowsAbout' => $a['assuntos'],
+        'worksFor' => ['@id' => abs_url('/#organizacao')]] + ($a['redes'] ? ['sameAs' => $a['redes']] : []);
+}
+
+function caixaAutor(array $a): string {
+    $ini = implode('', array_map(fn($w) => mb_substr($w, 0, 1), array_slice(explode(' ', $a['nome']), 0, 2)));
+    return '<aside class="autor-caixa" aria-label="Sobre o autor"><span class="autor-av" aria-hidden="true">' . e($ini) . '</span><div><p class="autor-nome"><a href="/autor/' . e($a['slug']) . '/">' . e($a['nome']) . '</a></p><p class="autor-cargo">' . e($a['cargo']) . '</p><p>' . e($a['bio']) . '</p><p class="autor-links"><a href="mailto:' . e($a['email']) . '">' . e($a['email']) . '</a> · <a href="/politica-editorial/">Política editorial</a></p></div></aside>';
+}
+
 function org(): array {
     global $cfg;
     return ['@type' => 'Organization', '@id' => abs_url('/#organizacao'), 'name' => $cfg['nome'], 'url' => abs_url('/'),
@@ -214,46 +271,64 @@ if (is_dir($OUT)) {
 /* ======================= POSTS ======================= */
 foreach ($posts as $i => $p) {
     $cat = $catPorSlug[$p['categoria']];
+    $autor = $autores[$p['autor']];
+    $noticia = $p['tipo'] === 'noticia';
     [$corpo, $indice] = ancorar($p['conteudo']);
-    $noticia = $p['categoria'] === 'noticias-da-grande-vitoria';
     [$migHtml, $migLd] = migalhas([['Início', '/'], [$cat['nome'], '/categoria/' . $cat['slug'] . '/'], [$p['titulo'], $p['url']]]);
 
-    $toc = '';
-    if (count($indice) >= 3) {
-        $toc = '<details class="indice" open><summary>Neste artigo</summary><ol>';
-        foreach ($indice as $h) $toc .= '<li><a href="#' . $h['id'] . '">' . e($h['texto']) . '</a></li>';
-        $toc .= '</ol></details>';
+    // Resumo rápido (2 a 3 linhas em negrito), logo após a linha fina
+    $resumo = '';
+    if (!empty($p['resumo'])) {
+        $resumo = '<div class="resumo" role="note"><p class="resumo-rot">Resumo rápido</p><ul>';
+        foreach ($p['resumo'] as $r) $resumo .= '<li><strong>' . $r . '</strong></li>';
+        $resumo .= '</ul></div>';
     }
     $img = '';
     if ($p['imagem']) {
-        $img = '<figure class="capa"><img src="' . e($p['imagem']['src']) . '" srcset="' . e($p['imagem']['src_640']) . ' 640w, ' . e($p['imagem']['src']) . ' 1200w" sizes="(max-width: 820px) 100vw, 780px" width="1200" height="675" alt="' . e($p['imagem']['alt']) . '" fetchpriority="high" decoding="async"></figure>';
+        $img = '<figure class="capa"><img src="' . e($p['imagem']['src']) . '" srcset="' . e($p['imagem']['src_640']) . ' 640w, ' . e($p['imagem']['src']) . ' 1200w" sizes="(max-width: 820px) 100vw, 760px" width="1200" height="675" alt="' . e($p['imagem']['alt']) . '" fetchpriority="high" decoding="async">' .
+            (!empty($p['imagem']['credito']) ? '<figcaption>' . e($p['imagem']['credito']) . '</figcaption>' : '') . '</figure>';
     }
-    $atualizado = substr($p['atualizado'], 0, 10) !== substr($p['publicado'], 0, 10)
-        ? ' · Atualizado em <time datetime="' . e(iso($p['atualizado'])) . '">' . data_br($p['atualizado']) . '</time>' : '';
+    // Notícia: lead com dataline. Guia/artigo: introdução + índice.
+    $abertura = '';
+    if ($noticia && !empty($p['lead'])) {
+        $abertura = '<p class="lead"><span class="dataline">' . e($p['dataline'] ?? '') . '</span> ' . $p['lead'] . '</p>';
+    } elseif (!$noticia && !empty($p['introducao'])) {
+        $abertura = '<div class="intro">' . $p['introducao'] . '</div>';
+    }
+    $toc = '';
+    if (!$noticia && count($indice) >= 3) {
+        $toc = '<nav class="indice" aria-label="Índice"><details open><summary>Índice do conteúdo</summary><ol>';
+        foreach ($indice as $h) $toc .= '<li><a href="#' . $h['id'] . '">' . e($h['texto']) . '</a></li>';
+        $toc .= '</ol></details></nav>';
+    }
+    $atualizado = substr($p['atualizado'], 0, 16) !== substr($p['publicado'], 0, 16)
+        ? '<span>Atualizado em <time datetime="' . e(iso($p['atualizado'])) . '">' . data_br($p['atualizado']) . ', às ' . date('G\hi', strtotime($p['atualizado'])) . '</time></span>' : '';
 
-    // relacionados: mesma categoria primeiro
     $rel = array_values(array_filter($posts, fn($o) => $o['slug'] !== $p['slug']));
     usort($rel, fn($a, $b) => ($b['categoria'] === $p['categoria']) <=> ($a['categoria'] === $p['categoria']) ?: strcmp($b['publicado'], $a['publicado']));
     $relHtml = '';
     foreach (array_slice($rel, 0, 3) as $o) $relHtml .= cartao($o);
 
-    $autor = $GLOBALS['cfg']['autor_padrao'];
     $ld = ['@context' => 'https://schema.org', '@graph' => [
         org(),
         ['@type' => 'WebSite', '@id' => abs_url('/#site'), 'url' => abs_url('/'), 'name' => $cfg['nome'], 'inLanguage' => 'pt-BR', 'publisher' => ['@id' => abs_url('/#organizacao')]],
+        pessoa($autor),
         array_filter([
             '@type' => $noticia ? 'NewsArticle' : 'Article',
             '@id' => abs_url($p['url']) . '#artigo',
             'headline' => mb_substr($p['titulo'], 0, 110),
+            'alternativeHeadline' => $p['linha_fina'] ?: null,
             'description' => $p['meta_descricao'],
             'image' => $p['imagem'] ? [abs_url($p['imagem']['src'])] : null,
             'datePublished' => iso($p['publicado']),
             'dateModified' => iso($p['atualizado']),
-            'author' => ['@type' => 'Organization', 'name' => $autor['nome'], 'url' => abs_url($autor['url'])],
+            'author' => ['@id' => abs_url('/autor/' . $autor['slug'] . '/#pessoa')],
             'publisher' => ['@id' => abs_url('/#organizacao')],
             'mainEntityOfPage' => abs_url($p['url']),
             'articleSection' => $cat['nome'],
-            'wordCount' => palavras($p['conteudo']),
+            'dateline' => $noticia ? ($p['dataline'] ?? null) : null,
+            'wordCount' => palavras(($p['lead'] ?? '') . ($p['introducao'] ?? '') . $p['conteudo']),
+            'citation' => $p['fontes'] ?? null,
             'inLanguage' => 'pt-BR',
         ]),
         $migLd,
@@ -267,18 +342,38 @@ foreach ($posts as $i => $p) {
         'url' => $p['url'], 'imagem' => $p['imagem']['src'] ?? null, 'og_type' => 'article',
         'head_extra' => '<meta property="article:published_time" content="' . e(iso($p['publicado'])) . '">' . "\n" .
             '<meta property="article:modified_time" content="' . e(iso($p['atualizado'])) . '">' . "\n" .
-            '<meta property="article:section" content="' . e($cat['nome']) . '">' . "\n" . jsonld($ld),
-    ]) . topo() . '<div class="cx estreito">' . $migHtml . '<article class="materia">
-<header class="materia-cab"><p class="chapeu"><a href="/categoria/' . e($cat['slug']) . '/">' . e($cat['nome']) . '</a></p>
+            '<meta property="article:section" content="' . e($cat['nome']) . '">' . "\n" .
+            '<meta property="article:author" content="' . e(abs_url('/autor/' . $autor['slug'] . '/')) . '">' . "\n" .
+            '<meta name="author" content="' . e($autor['nome']) . '">' . "\n" . jsonld($ld),
+    ]) . topo() . '<div class="cx">' . $migHtml . '<div class="com-lateral"><div class="principal"><article class="materia">
+<header class="materia-cab"><p class="chapeu"><a href="/categoria/' . e($cat['slug']) . '/">' . e($cat['nome']) . '</a> · ' . ($noticia ? 'Notícia' : 'Guia') . '</p>
 <h1>' . e($p['titulo']) . '</h1>' .
         ($p['linha_fina'] ? '<p class="linha-fina">' . e($p['linha_fina']) . '</p>' : '') .
-        '<p class="byline">Por <a href="' . e($autor['url']) . '">' . e($autor['nome']) . '</a> · Publicado em <time datetime="' . e(iso($p['publicado'])) . '">' . data_br($p['publicado']) . '</time>' . $atualizado . '</p></header>' .
-        $img . $toc . '<div class="texto">' . $corpo . '</div>
-<aside class="autor"><p><strong>' . e($autor['nome']) . '</strong> — ' . e($autor['descricao']) . ' <a href="/politica-editorial/">Nossa política editorial</a>.</p></aside>
+        '<p class="byline"><span>Por <a href="/autor/' . e($autor['slug']) . '/" rel="author">' . e($autor['nome']) . '</a></span><span>Publicado em <time datetime="' . e(iso($p['publicado'])) . '">' . data_br($p['publicado']) . ', às ' . date('G\hi', strtotime($p['publicado'])) . '</time></span>' . $atualizado . '</p></header>' .
+        $resumo . $img . $abertura . $toc . '<div class="texto">' . $corpo . '</div>' .
+        caixaAutor($autor) . '
 </article>
 <section class="relacionados" aria-labelledby="rel-t"><h2 id="rel-t">Leia também</h2><div class="grade">' . $relHtml . '</div></section>
-</div>' . rodape();
+</div>' . lateral($p['slug']) . '</div></div>' . rodape();
     gravar($p['url'], $html);
+}
+
+/* ======================= AUTORES ======================= */
+foreach ($autores as $a) {
+    $url = '/autor/' . $a['slug'] . '/';
+    [$migHtml, $migLd] = migalhas([['Início', '/'], [$a['nome'], $url]]);
+    $lista = '';
+    foreach (array_filter($posts, fn($p) => $p['autor'] === $a['slug']) as $p) $lista .= cartao($p);
+    $ld = ['@context' => 'https://schema.org', '@graph' => [org(), ['@type' => 'ProfilePage', 'url' => abs_url($url), 'name' => $a['nome'], 'mainEntity' => ['@id' => abs_url($url . '#pessoa')], 'inLanguage' => 'pt-BR'], pessoa($a), $migLd]];
+    $ass = '';
+    foreach ($a['assuntos'] as $s) $ass .= '<li>' . e($s) . '</li>';
+    gravar($url, cabecalho([
+        'titulo_seo' => $a['nome'] . ', editor do Vagas de Emprego GV: perfil e matérias',
+        'og_titulo' => $a['nome'] . ': editor do Vagas de Emprego GV e autor das matérias de emprego no ES',
+        'descricao' => mb_substr($a['bio'], 0, 157) . '…', 'url' => $url, 'og_type' => 'profile', 'head_extra' => jsonld($ld),
+    ]) . topo() . '<div class="cx">' . $migHtml . '<div class="com-lateral"><div class="principal"><article class="materia"><header class="materia-cab"><h1>' . e($a['nome']) . '</h1><p class="linha-fina">' . e($a['cargo']) . '</p></header>' .
+        '<div class="texto"><p>' . e($a['bio']) . '</p><h2>Assuntos que acompanha</h2><ul>' . $ass . '</ul><h2>Contato</h2><p><a href="mailto:' . e($a['email']) . '">' . e($a['email']) . '</a></p></div></article>' .
+        '<section aria-labelledby="ma"><h2 id="ma">Matérias de ' . e($a['nome']) . '</h2><div class="grade">' . $lista . '</div></section></div>' . lateral() . '</div></div>' . rodape());
 }
 
 /* ======================= HOME ======================= */
@@ -320,8 +415,8 @@ foreach ($categorias as $c) {
     gravar($url, cabecalho([
         'titulo_seo' => $c['titulo_seo'], 'og_titulo' => $c['og_titulo'], 'descricao' => $c['meta_descricao'], 'url' => $url,
         'imagem' => $lista[0]['imagem']['src'] ?? null, 'head_extra' => jsonld($ld),
-    ]) . topo() . '<div class="cx">' . $migHtml . '<header class="cat-cab"><h1>' . e($c['nome']) . '</h1><p>' . e($c['intro']) . '</p></header>
-<div class="grade">' . ($cards ?: '<p>Ainda não há publicações nesta seção.</p>') . '</div></div>' . rodape());
+    ]) . topo() . '<div class="cx">' . $migHtml . '<div class="com-lateral"><div class="principal"><header class="cat-cab"><h1>' . e($c['nome']) . '</h1><p>' . e($c['intro']) . '</p></header>
+<div class="grade">' . ($cards ?: '<p>Ainda não há publicações nesta seção.</p>') . '</div></div>' . lateral() . '</div></div>' . rodape());
 }
 
 /* ======================= PÁGINAS ======================= */
@@ -340,7 +435,7 @@ foreach ($paginas as $pg) {
     [$corpo] = ancorar($pg['conteudo']);
     gravar($url, cabecalho([
         'titulo_seo' => $pg['titulo_seo'], 'og_titulo' => $pg['og_titulo'], 'descricao' => $pg['meta_descricao'], 'url' => $url, 'head_extra' => jsonld($ld),
-    ]) . topo() . '<div class="cx' . ($pg['lista_posts'] ? '' : ' estreito') . '">' . $migHtml . '<article class="materia"><header class="materia-cab"><h1>' . e($pg['titulo']) . '</h1></header><div class="texto">' . $corpo . '</div></article>' . $lista . '</div>' . rodape());
+    ]) . topo() . '<div class="cx">' . $migHtml . '<div class="com-lateral"><div class="principal"><article class="materia"><header class="materia-cab"><h1>' . e($pg['titulo']) . '</h1></header><div class="texto">' . $corpo . '</div></article>' . $lista . '</div>' . lateral() . '</div></div>' . rodape());
 }
 
 /* ======================= 404 ======================= */
@@ -359,6 +454,7 @@ foreach ($categorias as $c) {
     $urls[] = ['/categoria/' . $c['slug'] . '/', $m ? max($m) : null];
 }
 foreach ($paginas as $pg) $urls[] = ['/' . $pg['slug'] . '/', $pg['slug'] === 'vagas-de-emprego' ? $ultimaMod : null];
+foreach ($autores as $a) $urls[] = ['/autor/' . $a['slug'] . '/', $ultimaMod];
 $xml = '<?xml version="1.0" encoding="UTF-8"?>' . "\n" . '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">' . "\n";
 foreach ($urls as [$u, $lm]) $xml .= '<url><loc>' . e(abs_url($u)) . '</loc>' . ($lm ? '<lastmod>' . iso($lm) . '</lastmod>' : '') . "</url>\n";
 foreach ($posts as $p) {
@@ -381,6 +477,8 @@ $llms = "# {$cfg['nome']}\n\n> {$cfg['descricao']}\n\nSite de vagas de emprego e
 foreach ($categorias as $c) $llms .= "- [{$c['nome']}]($D/categoria/{$c['slug']}/): " . $c['meta_descricao'] . "\n";
 $llms .= "\n## Publicações\n\n";
 foreach ($posts as $p) $llms .= "- [{$p['titulo']}]($D{$p['url']}): {$p['meta_descricao']}\n";
+$llms .= "\n## Autor\n\n";
+foreach ($autores as $a) $llms .= "- [{$a['nome']}]($D/autor/{$a['slug']}/): {$a['cargo']}\n";
 $llms .= "\n## Institucional\n\n";
 foreach ($paginas as $pg) if (!$pg['lista_posts'] && $pg['slug'] !== 'vagas-de-emprego-atualizada') $llms .= "- [{$pg['titulo']}]($D/{$pg['slug']}/)\n";
 file_put_contents("$OUT/llms.txt", $llms);

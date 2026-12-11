@@ -4,7 +4,7 @@
 
 Site de vagas de emprego e notícias de trabalho do Espírito Santo, com foco em Grande Vitória, Guarapari, Anchieta e Piúma. Toda matéria traz link para a fonte oficial (SINE, prefeituras, órgãos públicos). Não cobramos nada de candidatos.
 
-Contato: vagasdeempregosgv@gmail.com
+Contato: contato@vagasdeempregogv.com.br
 
 ## Seções
 
@@ -14,11 +14,15 @@ Contato: vagasdeempregosgv@gmail.com
 
 ## Publicações
 
-- [Vagas SINE Anchieta ES: Confira Oportunidades Atualizadas e Como se Candidatar](https://vagasdeempregogv.com.br/sine-anchieta-es-vagas/): Vagas do SINE Anchieta ES para moradores de Anchieta, Guarapari e Piúma: tabela de cargos, documentos exigidos, endereço e horário de atendimento.
-- [INSS Suspende Pagamentos para 10 Mil Pessoas por Falha em Agências](https://vagasdeempregogv.com.br/inss-suspende-pagamentos-para-10-mil/): INSS suspendeu pagamentos de cerca de 10 mil pessoas por falha no credenciamento de agências. Veja quem foi afetado e o passo a passo para regularizar.
-- [Marinha do Brasil abre vagas para nível técnico: veja como entrar](https://vagasdeempregogv.com.br/marinha-vagas-nivel-tecnico/): Vagas da Marinha do Brasil para nível técnico: áreas aceitas, requisitos, etapas do processo seletivo, benefícios da carreira e passo a passo da inscrição.
-- [SINE Anchieta hoje (04/05): 24 vagas abertas em construção civil, Samarco e hotelaria para moradores do litoral sul do ES](https://vagasdeempregogv.com.br/sine-anchieta-hoje-04-05/): SINE Anchieta abriu 24 vagas em 04/05 na construção civil, Samarco e hotelaria, várias sem experiência. Veja quem pode se candidatar e os documentos exigidos.
+- [Vagas SINE Anchieta ES: lista atualizada de cargos e como se candidatar](https://vagasdeempregogv.com.br/sine-anchieta-es-vagas/): Lista oficial do SINE Anchieta de 10/12/2026: 59 vagas em 19 cargos, quais dispensam experiência, quais aceitam moradores de Guarapari e o que levar.
+- [INSS suspende pagamentos para 10 mil pessoas por falha em agências credenciadas](https://vagasdeempregogv.com.br/inss-suspende-pagamentos-para-10-mil/): INSS suspendeu o pagamento de maio de 10 mil segurados após erro que reativou 69 agências da Crefisa. Veja quem foi afetado e como conferir o benefício.
+- [Marinha abre 400 vagas para nível técnico: veja como entrar e as próximas etapas](https://vagasdeempregogv.com.br/marinha-vagas-nivel-tecnico/): CP-CAP/2026 da Marinha tem 400 vagas para quem fez curso técnico: requisitos de idade e altura, etapas da seleção, calendário e como acompanhar.
+- [SINE Anchieta hoje (04/05): 24 vagas abertas em construção civil, Samarco e hotelaria para moradores do litoral sul do ES](https://vagasdeempregogv.com.br/sine-anchieta-hoje-04-05/): Lista do SINE Anchieta de 4/5/2026 com 24 vagas em construção civil, Samarco, hotelaria e comércio, quem podia se candidatar e documentos exigidos.
 - [Vagas de emprego no SINE Anchieta: como funciona e como se candidatar](https://vagasdeempregogv.com.br/vagas-de-emprego-no-sine-anchieta/): Como conseguir vagas de emprego no SINE Anchieta: endereço oficial na Casa do Cidadão, horário, documentos exigidos, limite de cartas e passo a passo.
+
+## Autor
+
+- [Raimundo Oliveira](https://vagasdeempregogv.com.br/autor/raimundo-oliveira/): Editor e autor do Vagas de Emprego GV
 
 ## Institucional
 
