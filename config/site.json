@@ -1,0 +1,33 @@
+{
+  "nome": "Vagas de Emprego GV",
+  "dominio": "https://vagasdeempregogv.com.br",
+  "idioma": "pt-BR",
+  "slogan": "Vagas de emprego, SINE e oportunidades na Grande Vitória e no litoral sul do ES",
+  "descricao": "Vagas de emprego atualizadas na Grande Vitória, Guarapari, Anchieta e Piúma: SINE, concursos e notícias de trabalho com fontes oficiais.",
+  "email_contato": "vagasdeempregosgv@gmail.com",
+  "whatsapp": "",
+  "logo": "/img/logo.png",
+  "imagem_padrao": "/img/capa-padrao.webp",
+  "autor_padrao": {
+    "nome": "Redação Vagas de Emprego GV",
+    "url": "/sobre/",
+    "descricao": "Equipe que acompanha vagas do SINE, concursos e notícias de trabalho no Espírito Santo, sempre com link para a fonte oficial."
+  },
+  "redes": [],
+  "ga4_id": "",
+  "adsense_client": "",
+  "menu": [
+    {"titulo": "Início", "url": "/"},
+    {"titulo": "Vagas de emprego", "url": "/vagas-de-emprego/"},
+    {"titulo": "SINE Anchieta ES", "url": "/categoria/sine-anchieta-es/"},
+    {"titulo": "Notícias", "url": "/categoria/noticias-da-grande-vitoria/"},
+    {"titulo": "Cadastre sua vaga", "url": "/vagas-de-emprego-atualizada/"}
+  ],
+  "rodape": [
+    {"titulo": "Sobre", "url": "/sobre/"},
+    {"titulo": "Contato", "url": "/contato/"},
+    {"titulo": "Política Editorial", "url": "/politica-editorial/"},
+    {"titulo": "Política de Privacidade", "url": "/politica-de-privacidade/"},
+    {"titulo": "Termos de Uso", "url": "/termos-de-uso/"}
+  ]
+}

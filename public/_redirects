@@ -1,0 +1,11 @@
+# Endereços antigos do WordPress
+/category/uncategorized/ /categoria/sine-anchieta-es/ 301
+/category/:slug/ /categoria/:slug/ 301
+/emprego/ /vagas-de-emprego/ 301
+/sample-page/ / 301
+/feed/ /feed.xml 301
+/sitemap_index.xml /sitemap.xml 301
+/post-sitemap.xml /sitemap.xml 301
+/page-sitemap.xml /sitemap.xml 301
+/category-sitemap.xml /sitemap.xml 301
+/author/* /sobre/ 301

@@ -1,0 +1,30 @@
+User-agent: *
+Allow: /
+
+# Buscadores de IA liberados (citação e respostas)
+User-agent: Google-Extended
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+Sitemap: https://vagasdeempregogv.com.br/sitemap.xml
+Sitemap: https://vagasdeempregogv.com.br/news-sitemap.xml

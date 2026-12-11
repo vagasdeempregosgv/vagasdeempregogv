@@ -1,0 +1,65 @@
+[
+  {
+    "slug": "vagas-de-emprego",
+    "titulo": "Vagas de emprego na Grande Vitória e no litoral sul do ES",
+    "titulo_seo": "Vagas de emprego no ES: SINE, concursos e mais | Vagas GV",
+    "og_titulo": "Vagas de emprego no ES: listas do SINE, concursos e como se candidatar",
+    "meta_descricao": "Encontre vagas de emprego no Espírito Santo: listas do SINE Anchieta, concursos com inscrições abertas e dicas de documentos para se candidatar sem erro.",
+    "lista_posts": true,
+    "conteudo": "<p>Esta página reúne todas as vagas e oportunidades de trabalho que publicamos para quem mora na Grande Vitória, em Guarapari, Anchieta, Piúma e no restante do Espírito Santo. Cada lista traz o cargo, os requisitos, os documentos e o local de atendimento, com link para a fonte oficial.</p>\n<h2>Como usar esta lista de vagas</h2>\n<p>Abra a matéria da vaga que combina com o seu perfil, confira se você mora em uma das cidades aceitas pelo empregador e separe os documentos antes de ir ao atendimento. As vagas do SINE são preenchidas por ordem de encaminhamento e podem mudar sem aviso, então confirme a disponibilidade no dia.</p>\n<ul>\n<li>Leve RG, CPF, carteira de trabalho, comprovante de residência e currículo com o número do PIS.</li>\n<li>Candidate-se só às vagas que pedem a escolaridade e a experiência que você tem.</li>\n<li>Desconfie de quem cobra para \"garantir\" uma vaga: o atendimento do SINE é gratuito.</li>\n</ul>"
+  },
+  {
+    "slug": "vagas-de-emprego-atualizada",
+    "titulo": "Cadastre sua vaga de emprego",
+    "titulo_seo": "Cadastre sua vaga de emprego grátis no ES | Vagas GV",
+    "og_titulo": "Sua empresa está contratando? Divulgue a vaga gratuitamente no ES",
+    "meta_descricao": "Empresa ou recrutador no Espírito Santo? Envie sua vaga de emprego por e-mail com cargo, requisitos e contato e nós avaliamos a publicação sem custo.",
+    "lista_posts": false,
+    "conteudo": "<p>Se a sua empresa está contratando na Grande Vitória, em Guarapari, Anchieta, Piúma ou em outra cidade do Espírito Santo, você pode enviar a vaga para avaliarmos a publicação. A divulgação é gratuita.</p>\n<h2>Como enviar a sua vaga</h2>\n<p>Mande um e-mail para <a href=\"mailto:vagasdeempregosgv@gmail.com\">vagasdeempregosgv@gmail.com</a> com o assunto <strong>Nova vaga</strong> e as informações abaixo. Vagas sem empresa identificada, sem forma de contato ou que cobrem qualquer valor do candidato não são publicadas.</p>\n<div class=\"tabela\"><table><thead><tr><th>Informação</th><th>Exemplo</th></tr></thead><tbody><tr><td>Cargo e número de vagas</td><td>Auxiliar de estoque (2 vagas)</td></tr><tr><td>Cidade e bairro de trabalho</td><td>Guarapari, Muquiçaba</td></tr><tr><td>Requisitos</td><td>Ensino fundamental, sem experiência</td></tr><tr><td>Salário e benefícios (se puder informar)</td><td>Vale-transporte e alimentação</td></tr><tr><td>Como o candidato se inscreve</td><td>E-mail, WhatsApp ou endereço</td></tr><tr><td>Prazo da vaga</td><td>Até 20/12</td></tr></tbody></table></div>\n<h2>O que acontece depois</h2>\n<p>Conferimos os dados com a empresa antes de publicar. Quando a vaga for preenchida, avise pelo mesmo e-mail para retirarmos a publicação.</p>"
+  },
+  {
+    "slug": "sobre",
+    "titulo": "Sobre o Vagas de Emprego GV",
+    "titulo_seo": "Sobre o Vagas de Emprego GV: quem somos e como trabalhamos",
+    "og_titulo": "Quem faz o Vagas de Emprego GV e como apuramos as vagas publicadas",
+    "meta_descricao": "Conheça o Vagas de Emprego GV, site que reúne vagas do SINE, concursos e notícias de trabalho no Espírito Santo, sempre com link para a fonte oficial.",
+    "lista_posts": false,
+    "conteudo": "<p>O Vagas de Emprego GV reúne vagas de emprego, listas do SINE, concursos e notícias de trabalho para quem vive na Grande Vitória e no litoral sul do Espírito Santo, com foco em Guarapari, Anchieta e Piúma.</p>\n<h2>Como apuramos as vagas</h2>\n<p>As listas de vagas vêm de fontes públicas, como as páginas oficiais do SINE, das prefeituras e dos órgãos que abrem concursos. Toda matéria traz o link da fonte para você conferir. Não cobramos nada de candidatos e não fazemos intermediação de contratação.</p>\n<h2>Fale com a redação</h2>\n<p>Encontrou um erro ou quer sugerir uma pauta? Escreva para <a href=\"mailto:vagasdeempregosgv@gmail.com\">vagasdeempregosgv@gmail.com</a>. Veja também a nossa <a href=\"/politica-editorial/\">política editorial e de correções</a>.</p>"
+  },
+  {
+    "slug": "contato",
+    "titulo": "Contato",
+    "titulo_seo": "Contato do Vagas de Emprego GV: e-mail e envio de vagas",
+    "og_titulo": "Fale com o Vagas de Emprego GV: correções, sugestões e envio de vagas",
+    "meta_descricao": "Entre em contato com o Vagas de Emprego GV por e-mail para enviar uma vaga, pedir correção de uma matéria ou sugerir pauta sobre emprego no Espírito Santo.",
+    "lista_posts": false,
+    "conteudo": "<p>O canal de contato do Vagas de Emprego GV é o e-mail <a href=\"mailto:vagasdeempregosgv@gmail.com\">vagasdeempregosgv@gmail.com</a>.</p>\n<ul>\n<li><strong>Empresas e recrutadores:</strong> veja como <a href=\"/vagas-de-emprego-atualizada/\">cadastrar sua vaga</a>.</li>\n<li><strong>Correções:</strong> informe o endereço da matéria e o trecho que precisa ser corrigido.</li>\n<li><strong>Candidatos:</strong> não recebemos currículos. Para se candidatar, siga as instruções de cada vaga.</li>\n</ul>"
+  },
+  {
+    "slug": "politica-editorial",
+    "titulo": "Política editorial e de correções",
+    "titulo_seo": "Política editorial e de correções | Vagas de Emprego GV",
+    "og_titulo": "Como o Vagas de Emprego GV escolhe, confere e corrige o que publica",
+    "meta_descricao": "Saiba como o Vagas de Emprego GV seleciona vagas e notícias, quais fontes usa, como identifica conteúdo patrocinado e como pedir a correção de uma matéria.",
+    "lista_posts": false,
+    "conteudo": "<p>Publicamos vagas e notícias de trabalho que tenham fonte identificável: órgãos públicos, SINE, prefeituras, editais oficiais ou a própria empresa contratante.</p>\n<h2>Fontes e conferência</h2>\n<p>Toda matéria traz o link da fonte oficial consultada. Quando uma vaga ou edital muda, atualizamos o texto e a data de atualização exibida no topo da página.</p>\n<h2>Correções</h2>\n<p>Erros são corrigidos assim que confirmados. Correções que mudam o sentido da informação são indicadas no próprio texto. Para pedir uma correção, escreva para <a href=\"mailto:vagasdeempregosgv@gmail.com\">vagasdeempregosgv@gmail.com</a>.</p>\n<h2>Publicidade e links patrocinados</h2>\n<p>O site pode exibir anúncios. Links patrocinados ou de afiliados são marcados como tal e não influenciam a seleção das vagas.</p>"
+  },
+  {
+    "slug": "politica-de-privacidade",
+    "titulo": "Política de privacidade",
+    "titulo_seo": "Política de privacidade e cookies | Vagas de Emprego GV",
+    "og_titulo": "Política de privacidade: quais dados o Vagas de Emprego GV usa e por quê",
+    "meta_descricao": "Veja quais dados o Vagas de Emprego GV coleta, como usamos cookies de medição e de anúncios com o seu consentimento e como exercer seus direitos pela LGPD.",
+    "lista_posts": false,
+    "conteudo": "<p>Esta política explica como o Vagas de Emprego GV trata dados pessoais, de acordo com a Lei Geral de Proteção de Dados (Lei 13.709/2018).</p>\n<h2>Que dados coletamos</h2>\n<p>Não pedimos cadastro nem currículo. Com o seu consentimento, ferramentas de medição de audiência e de anúncios podem usar cookies para registrar dados de navegação, como páginas visitadas, tipo de dispositivo e cidade aproximada.</p>\n<h2>Cookies e consentimento</h2>\n<p>Ao entrar no site, você escolhe se aceita cookies de medição e de anúncios. Sem o seu aceite, essas ferramentas funcionam no modo restrito, sem cookies de identificação. Você pode mudar a escolha a qualquer momento pelo link <strong>Preferências de cookies</strong> no rodapé.</p>\n<h2>Seus direitos</h2>\n<p>Você pode pedir acesso, correção ou exclusão de dados pelo e-mail <a href=\"mailto:vagasdeempregosgv@gmail.com\">vagasdeempregosgv@gmail.com</a>.</p>"
+  },
+  {
+    "slug": "termos-de-uso",
+    "titulo": "Termos de uso",
+    "titulo_seo": "Termos de uso do site Vagas de Emprego GV: regras e limites",
+    "og_titulo": "Termos de uso do Vagas de Emprego GV: o que você precisa saber",
+    "meta_descricao": "Termos de uso do Vagas de Emprego GV: o site divulga vagas e notícias de fontes públicas, não faz contratação e não cobra nada de candidatos ou empresas.",
+    "lista_posts": false,
+    "conteudo": "<p>Ao usar o Vagas de Emprego GV, você concorda com os termos abaixo.</p>\n<h2>Natureza do serviço</h2>\n<p>O site divulga vagas e notícias de trabalho com base em fontes públicas e em informações enviadas por empresas. Não somos agência de empregos, não fazemos seleção e não garantimos contratação.</p>\n<h2>Responsabilidade</h2>\n<p>As vagas podem ser preenchidas ou alteradas pelo empregador sem aviso. Confirme sempre as informações na fonte oficial indicada em cada matéria antes de se deslocar.</p>\n<h2>Cobranças</h2>\n<p>Não cobramos nada de candidatos. Se alguém pedir pagamento em nome deste site para garantir uma vaga, não pague e avise pelo e-mail <a href=\"mailto:vagasdeempregosgv@gmail.com\">vagasdeempregosgv@gmail.com</a>.</p>"
+  }
+]
