@@ -16,6 +16,7 @@ Contato: contato@vagasdeempregogv.com.br
 
 ## Publicações
 
+- [Cursos para as vagas do Sine na Grande Vitória: qual fazer para cada cargo](https://vagasdeempregogv.com.br/cursos-para-vagas-do-sine/): Cursos para as vagas do Sine na Grande Vitória: qual fazer para caixa, logística, vendas, cozinha e telemarketing, com preço e carga horária de cada um. Markdown: https://vagasdeempregogv.com.br/cursos-para-vagas-do-sine.md
 - [Vagas no Sine de Guarapari (ES): endereço na Praia do Morro, vagas e como se candidatar](https://vagasdeempregogv.com.br/vagas-sine-guarapari/): Vagas no Sine de Guarapari (ES): posto na Av. Paris, 686, Praia do Morro, 63 vagas em 7/12/2026, vagas do SINE Anchieta e documentos para levar. Markdown: https://vagasdeempregogv.com.br/vagas-sine-guarapari.md
 - [Vagas no Sine de Vitória (ES): cargos abertos, Agência do Trabalhador e Trabalha Vix](https://vagasdeempregogv.com.br/vagas-sine-vitoria/): Vagas no Sine de Vitória (ES): 105 vagas em 12/12/2026, cargos abertos, endereço da Agência do Trabalhador em Itararé e como usar o Trabalha Vix. Markdown: https://vagasdeempregogv.com.br/vagas-sine-vitoria.md
 - [Vagas no Sine de Cariacica (ES): cargos abertos, Agência do Trabalhador e endereços](https://vagasdeempregogv.com.br/vagas-sine-cariacica/): Vagas no Sine de Cariacica (ES): 694 vagas em 12/12/2026, cargos abertos, endereço do Faça Fácil, Agência do Trabalhador e documentos para levar. Markdown: https://vagasdeempregogv.com.br/vagas-sine-cariacica.md
