@@ -16,6 +16,7 @@ Contato: contato@vagasdeempregogv.com.br
 
 ## Publicações
 
+- [Trabalhe Conosco ou Sine? Onde mandar o currículo no Espírito Santo](https://vagasdeempregogv.com.br/trabalhe-conosco-ou-sine/): Trabalhe Conosco ou Sine? Veja quando usar cada um, os setores que mais contratam no ES e onde está o cadastro de currículo de Extrabom, Imetame e mais. Markdown: https://vagasdeempregogv.com.br/trabalhe-conosco-ou-sine.md
 - [Cursos para as vagas do Sine na Grande Vitória: qual fazer para cada cargo](https://vagasdeempregogv.com.br/cursos-para-vagas-do-sine/): Cursos para as vagas do Sine na Grande Vitória: qual fazer para caixa, logística, vendas, cozinha e telemarketing, com preço e carga horária de cada um. Markdown: https://vagasdeempregogv.com.br/cursos-para-vagas-do-sine.md
 - [Vagas no Sine de Guarapari (ES): endereço na Praia do Morro, vagas e como se candidatar](https://vagasdeempregogv.com.br/vagas-sine-guarapari/): Vagas no Sine de Guarapari (ES): posto na Av. Paris, 686, Praia do Morro, 63 vagas em 7/12/2026, vagas do SINE Anchieta e documentos para levar. Markdown: https://vagasdeempregogv.com.br/vagas-sine-guarapari.md
 - [Vagas no Sine de Vitória (ES): cargos abertos, Agência do Trabalhador e Trabalha Vix](https://vagasdeempregogv.com.br/vagas-sine-vitoria/): Vagas no Sine de Vitória (ES): 105 vagas em 12/12/2026, cargos abertos, endereço da Agência do Trabalhador em Itararé e como usar o Trabalha Vix. Markdown: https://vagasdeempregogv.com.br/vagas-sine-vitoria.md

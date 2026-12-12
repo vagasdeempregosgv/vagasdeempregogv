@@ -4,7 +4,7 @@
 /category/:slug/page/* /categoria/:slug/ 301
 /category/:slug/feed/ /feed.xml 301
 /category/:slug/ /categoria/:slug/ 301
-/trabalhe-conosco-rede-vix/ /vagas-de-emprego/ 301
+/trabalhe-conosco-rede-vix/ /trabalhe-conosco-ou-sine/ 301
 /enviar-vagas/ /vagas-de-emprego-atualizada/ 301
 /politica-de-transparencia/ /politica-editorial/ 301
 /page/* / 301
