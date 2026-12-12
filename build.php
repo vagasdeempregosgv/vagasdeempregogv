@@ -591,7 +591,10 @@ if ($cfg['adsense_client']) {
 }
 
 /* ======================= Cloudflare Pages: redirecionamentos e cabeçalhos ======================= */
-$redir = "# Endereços antigos do WordPress\n/category/uncategorized/ /categoria/sine-anchieta-es/ 301\n/category/:slug/ /categoria/:slug/ 301\n/emprego/ /vagas-de-emprego/ 301\n/sample-page/ / 301\n/feed/ /feed.xml 301\n/sitemap_index.xml /sitemap.xml 301\n/post-sitemap.xml /sitemap.xml 301\n/page-sitemap.xml /sitemap.xml 301\n/category-sitemap.xml /sitemap.xml 301\n/author/* /sobre/ 301\n";
+$redir = "# Endereços antigos do WordPress\n/category/uncategorized/ /categoria/sine-anchieta-es/ 301\n/category/uncategorized/* /categoria/sine-anchieta-es/ 301\n/category/:slug/page/* /categoria/:slug/ 301\n/category/:slug/feed/ /feed.xml 301\n/category/:slug/ /categoria/:slug/ 301\n"
+    . "/trabalhe-conosco-rede-vix/ /vagas-de-emprego/ 301\n/enviar-vagas/ /vagas-de-emprego-atualizada/ 301\n/politica-de-transparencia/ /politica-editorial/ 301\n"
+    . "/page/* / 301\n/tag/* /vagas-de-emprego/ 301\n/comments/feed/ /feed.xml 301\n/index.php / 301\n/:slug/feed/ /:slug/ 301\n/:slug/amp/ /:slug/ 301\n/amp/ / 301\n"
+    . "/emprego/ /vagas-de-emprego/ 301\n/sample-page/ / 301\n/feed/ /feed.xml 301\n/sitemap_index.xml /sitemap.xml 301\n/post-sitemap.xml /sitemap.xml 301\n/page-sitemap.xml /sitemap.xml 301\n/category-sitemap.xml /sitemap.xml 301\n/author/* /sobre/ 301\n";
 file_put_contents("$OUT/_redirects", $redir);
 
 file_put_contents("$OUT/_headers", <<<TXT

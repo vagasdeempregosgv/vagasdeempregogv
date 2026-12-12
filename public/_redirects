@@ -1,6 +1,19 @@
 # Endereços antigos do WordPress
 /category/uncategorized/ /categoria/sine-anchieta-es/ 301
+/category/uncategorized/* /categoria/sine-anchieta-es/ 301
+/category/:slug/page/* /categoria/:slug/ 301
+/category/:slug/feed/ /feed.xml 301
 /category/:slug/ /categoria/:slug/ 301
+/trabalhe-conosco-rede-vix/ /vagas-de-emprego/ 301
+/enviar-vagas/ /vagas-de-emprego-atualizada/ 301
+/politica-de-transparencia/ /politica-editorial/ 301
+/page/* / 301
+/tag/* /vagas-de-emprego/ 301
+/comments/feed/ /feed.xml 301
+/index.php / 301
+/:slug/feed/ /:slug/ 301
+/:slug/amp/ /:slug/ 301
+/amp/ / 301
 /emprego/ /vagas-de-emprego/ 301
 /sample-page/ / 301
 /feed/ /feed.xml 301
