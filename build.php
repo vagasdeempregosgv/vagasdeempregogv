@@ -198,7 +198,7 @@ function rodape(): string {
 <div class="cx">
 <p class="rodape-marca"><strong>{$cfg['nome']}</strong> — {$cfg['slogan']}.</p>
 <nav aria-label="Institucional"><ul>$links<li><button type="button" class="link-bt" data-cookies>Preferências de cookies</button></li></ul></nav>
-<p class="rodape-aviso">Não cobramos nada de candidatos. Vagas podem mudar sem aviso: confirme sempre na fonte oficial.</p>
+<p class="rodape-aviso">Site jornalístico independente, sem vínculo com o Sine, prefeituras ou governos. Não cobramos nada de candidatos. Vagas podem mudar sem aviso: confirme sempre na fonte oficial.</p>
 <p>© $ano {$cfg['nome']}</p>
 </div>
 </footer>
