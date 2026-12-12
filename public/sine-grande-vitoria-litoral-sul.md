@@ -4,12 +4,13 @@
 
 - Autor: [Raimundo Oliveira](https://vagasdeempregogv.com.br/autor/raimundo-oliveira/), Editor do Vagas de Emprego GV
 - Publicado em: 11 de dezembro de 2026, às 23h30
+- Atualizado em: 12 de dezembro de 2026, às 18h46
 - Categoria: SINE no Espírito Santo (guia)
 - Endereço original: https://vagasdeempregogv.com.br/sine-grande-vitoria-litoral-sul/
 
 ## Resumo rápido
 
-- A Setades lista 10 agências estaduais do Sine no ES. No litoral sul, só Anchieta e Marataízes; Guarapari, Piúma e Iconha não têm agência estadual.
+- A Setades lista 10 agências estaduais do Sine no ES. Guarapari não tem agência estadual, mas tem posto municipal na Praia do Morro.
 - Os Sines da Grande Vitória somavam 3.006 vagas abertas em 11/12/2026, segundo o painel Trabalha Vix.
 - Para essas vagas, o encaminhamento pode ser feito em qualquer Sine, de acordo com a Prefeitura de Vitória.
 
@@ -46,20 +47,20 @@ Guarapari, Piúma e Iconha não têm agência estadual na lista da Setades. Para
 | Piúma | 16 cargos, 55 vagas, em Anchieta, Piúma e Iconha |
 | Iconha | 4 cargos, 10 vagas, com trabalho em Iconha |
 
-A contagem detalhada, cargo por cargo, está na [lista atualizada de vagas do SINE Anchieta](https://vagasdeempregogv.com.br/sine-anchieta-es-vagas/). Em Guarapari, o guia do [Sine Guarapari no Vix RH](https://sine.vixrh.com/sine-guarapari/) registra um endereço antigo de posto na Avenida Santo Antônio, em Muquiçaba, e avisa que ele não aparece na lista atual da Setades. Confirme na prefeitura antes de ir.
+A contagem detalhada, cargo por cargo, está na [lista atualizada de vagas do SINE Anchieta](https://vagasdeempregogv.com.br/sine-anchieta-es-vagas/). Guarapari, mesmo fora da lista estadual, tem um posto municipal do Sine no Centro Administrativo Prefeito Benedito Lyra, na Avenida Paris, 686, na Praia do Morro, das 8h às 17h. Veja o [guia do Sine de Guarapari](https://vagasdeempregogv.com.br/vagas-sine-guarapari/).
 
 ## Sine na Grande Vitória: Vitória, Vila Velha, Serra e Cariacica
 
-Na Grande Vitória, só Cariacica tem agência estadual. Vitória, Vila Velha e Serra são atendidas por postos municipais, que aparecem como Sine Vitória, Sine Vila Velha e Sine Serra no painel Trabalha Vix, da Prefeitura de Vitória. Os endereços abaixo vêm da Setades e dos guias do Vix RH, com fonte indicada.
+Na Grande Vitória, só Cariacica tem agência estadual. Vitória, Vila Velha e Serra são atendidas por postos municipais, que aparecem como Sine Vitória, Sine Vila Velha e Sine Serra no painel Trabalha Vix, da Prefeitura de Vitória. Os endereços abaixo vêm da Setades e das prefeituras, com fonte indicada, e cada posto tem um guia próprio com as vagas por cargo.
 
 | Posto | Endereço | Telefone | Fonte |
 | --- | --- | --- | --- |
-| Sine Cariacica (estadual) | Rodovia Leste-Oeste, 154, Santo André (Faça Fácil) | (27) 3636‑0047 | [Setades](https://setades.es.gov.br/agencias) |
-| Sine Vitória (municipal) | Av. Princesa Isabel, 599, Ed. Marco, Centro | (27) 3132‑5310 | [Vix RH](https://sine.vixrh.com/sine-vitoria/) |
-| Sine Vila Velha (municipal) | Rua 7 de Setembro, 95, Centro | (27) 3139‑9670 | [Vix RH](https://sine.vixrh.com/sine-vila-velha/) |
-| Sine Serra (municipal) | Av. Talma Rodrigues Ribeiro, 5416, Portal de Jacaraípe | (27) 3138‑7097 | [Vix RH](https://sine.vixrh.com/sine-serra/) |
+| [Sine Cariacica](https://vagasdeempregogv.com.br/vagas-sine-cariacica/) (estadual) | Rodovia Leste-Oeste, 154, Santo André (Faça Fácil) | (27) 3636‑0047 | [Setades](https://setades.es.gov.br/agencias) |
+| [Sine Vitória](https://vagasdeempregogv.com.br/vagas-sine-vitoria/) (municipal) | Av. Maruípe, 2.544, Itararé (Agência Municipal do Trabalhador) | (27) 3132‑5310 | [Prefeitura de Vitória](https://www.vitoria.es.gov.br/semcid/agencia-municipal-do-trabalhador) |
+| [Sine Vila Velha](https://vagasdeempregogv.com.br/vagas-sine-vila-velha/) (municipal) | Vila do Empreendedor, Subsolo A do Boulevard Shopping, Itaparica | Não divulgado | [Prefeitura, via Tribuna Online](https://tribunaonline.com.br/empregoseestagios/veja-as-vagas-de-emprego-com-carteira-assinada-disponiveis-no-sine-de-vila-velha-301198) |
+| [Sine Serra](https://vagasdeempregogv.com.br/vagas-sine-serra/) (municipal) | Pró-Cidadão, Av. Talma Rodrigues Ribeiro, 5.416, Portal de Jacaraípe | (27) 3252‑7406 | [Prefeitura da Serra](https://maisemprego.serra.es.gov.br/) |
 
-O horário dos postos municipais não aparece nessas fontes, então ligue antes de sair de casa.
+Os três postos municipais atendem de segunda a sexta, das 8h às 17h, segundo as prefeituras. Ligue antes de sair de casa para confirmar.
 
 ## Quantas vagas os Sines da Grande Vitória têm agora
 
@@ -97,7 +98,7 @@ Para vagas fora do Sine, com link direto de candidatura nas empresas, veja tamb�
 
 ### Guarapari tem agência do Sine?
 
-Não há agência estadual de Guarapari na lista atual da Setades. A agência estadual mais próxima é a de Anchieta, que tem vagas abertas a moradores de Guarapari.
+Guarapari não tem agência estadual, mas tem posto municipal do Sine na Avenida Paris, 686, na Praia do Morro. O SINE Anchieta também tem vagas abertas a moradores de Guarapari.
 
 ### Posso pedir encaminhamento em um Sine de outra cidade?
 
@@ -115,7 +116,9 @@ Carteira de identidade, CPF, carteira de trabalho e comprovante de endereço, na
 
 Não. O atendimento é gratuito. Desconfie de quem cobra para garantir vaga.
 
-**Fontes:** [Setades — Agências do Sine](https://setades.es.gov.br/agencias); [Prefeitura de Vitória — Trabalha Vix](https://trabalhavix.vitoria.es.gov.br/); [Prefeitura de Anchieta — SINE: vagas de emprego](https://www.anchieta.es.gov.br/pagina/2087/sine-vagas-de-emprego); [Vix RH — guias do Sine por cidade](https://sine.vixrh.com/). Dados consultados em 11 de dezembro de 2026.
+**Fontes:** [Setades — Agências do Sine](https://setades.es.gov.br/agencias); [Prefeitura de Vitória — Trabalha Vix](https://trabalhavix.vitoria.es.gov.br/); [Prefeitura de Anchieta — SINE: vagas de emprego](https://www.anchieta.es.gov.br/pagina/2087/sine-vagas-de-emprego); [Vix RH — guias do Sine por cidade](https://sine.vixrh.com/). Dados consultados em 11 e 12 de dezembro de 2026.
+
+*Correção em 12/12/2026: a versão anterior dizia que Guarapari não tinha posto do Sine e trazia endereços desatualizados dos Sines de Vitória, Vila Velha e Serra. O texto foi corrigido com os endereços informados pelas prefeituras.*
 
 ---
 
