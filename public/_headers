@@ -13,3 +13,8 @@
 
 /*.xml
   Cache-Control: public, max-age=600
+
+/*.md
+  Content-Type: text/markdown; charset=utf-8
+  Cache-Control: public, max-age=600
+  X-Robots-Tag: noindex

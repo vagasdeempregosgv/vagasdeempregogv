@@ -80,6 +80,40 @@ function ancorar(string $html): array {
     return [$html, $indice];
 }
 
+/** Converte o HTML das matérias (subconjunto simples) em Markdown */
+function md(string $html): string {
+    $html = preg_replace('#<div class="tabela">(.*?)</div>#s', '$1', $html);
+    $html = preg_replace_callback('#<table>(.*?)</table>#s', function ($m) {
+        preg_match_all('#<tr>(.*?)</tr>#s', $m[1], $rows);
+        $out = []; $i = 0;
+        foreach ($rows[1] as $r) {
+            preg_match_all('#<t[hd]>(.*?)</t[hd]>#s', $r, $c);
+            $cel = array_map(fn($x) => trim(str_replace('|', '/', md_inline($x))), $c[1]);
+            $out[] = '| ' . implode(' | ', $cel) . ' |';
+            if ($i++ === 0) $out[] = '|' . str_repeat(' --- |', count($cel));
+        }
+        return "\n\n" . implode("\n", $out) . "\n\n";
+    }, $html);
+    $html = preg_replace_callback('#<(ul|ol)>(.*?)</\1>#s', function ($m) {
+        preg_match_all('#<li>(.*?)</li>#s', $m[2], $li); $n = 1; $out = '';
+        foreach ($li[1] as $x) $out .= ($m[1] === 'ol' ? ($n++) . '. ' : '- ') . trim(md_inline($x)) . "\n";
+        return "\n\n" . $out . "\n";
+    }, $html);
+    $html = preg_replace_callback('#<h2[^>]*>(.*?)</h2>#s', fn($m) => "\n\n## " . trim(md_inline($m[1])) . "\n\n", $html);
+    $html = preg_replace_callback('#<h3[^>]*>(.*?)</h3>#s', fn($m) => "\n\n### " . trim(md_inline($m[1])) . "\n\n", $html);
+    $html = preg_replace_callback('#<p[^>]*>(.*?)</p>#s', fn($m) => "\n\n" . trim(md_inline($m[1])) . "\n\n", $html);
+    $txt = trim(preg_replace("/\n{3,}/", "\n\n", md_inline($html)));
+    return $txt;
+}
+function md_inline(string $h): string {
+    global $D;
+    $h = preg_replace_callback('#<a [^>]*href="([^"]+)"[^>]*>(.*?)</a>#s', fn($m) => '[' . strip_tags($m[2]) . '](' . (str_starts_with($m[1], '/') ? $D . $m[1] : $m[1]) . ')', $h);
+    $h = preg_replace('#<(strong|b)>(.*?)</\1>#s', '**$2**', $h);
+    $h = preg_replace('#<(em|i)>(.*?)</\1>#s', '*$2*', $h);
+    $h = preg_replace('#<br\s*/?>#', "  \n", $h);
+    return html_entity_decode(strip_tags($h), ENT_QUOTES | ENT_HTML5, 'UTF-8');
+}
+
 /* ======================= blocos de layout ======================= */
 function cabecalho(array $m): string {
     global $cfg;
@@ -366,7 +400,8 @@ foreach ($posts as $i => $p) {
             '<meta property="article:modified_time" content="' . e(iso($p['atualizado'])) . '">' . "\n" .
             '<meta property="article:section" content="' . e($cat['nome']) . '">' . "\n" .
             '<meta property="article:author" content="' . e(abs_url('/autor/' . $autor['slug'] . '/')) . '">' . "\n" .
-            '<meta name="author" content="' . e($autor['nome']) . '">' . "\n" . jsonld($ld),
+            '<meta name="author" content="' . e($autor['nome']) . '">' . "\n" .
+            '<link rel="alternate" type="text/markdown" href="/' . e($p['slug']) . '.md" title="Versão em Markdown">' . "\n" . jsonld($ld),
     ]) . topo() . '<div class="cx">' . $migHtml . '<div class="com-lateral"><div class="principal"><article class="materia">
 <header class="materia-cab"><p class="chapeu"><a href="/categoria/' . e($cat['slug']) . '/">' . e($cat['nome']) . '</a><span class="tipo tipo-' . ($noticia ? 'noticia' : 'guia') . '">' . ($noticia ? 'Notícia' : 'Guia') . '</span></p>
 <h1>' . e($p['titulo']) . '</h1>' .
@@ -378,6 +413,19 @@ foreach ($posts as $i => $p) {
 <section class="relacionados" aria-labelledby="rel-t"><h2 id="rel-t" class="sec-t">Leia também</h2><div class="grade">' . $relHtml . '</div></section>
 </div>' . lateral($p['slug']) . '</div></div>' . rodape();
     gravar($p['url'], $html);
+
+    // Versão em Markdown (para IA/LLM): /slug.md
+    $mdTxt = "# " . $p['titulo'] . "\n\n> " . $p['linha_fina'] . "\n\n";
+    $mdTxt .= "- Autor: [" . $autor['nome'] . "](" . abs_url('/autor/' . $autor['slug'] . '/') . "), " . $autor['cargo'] . "\n";
+    $mdTxt .= "- Publicado em: " . data_br($p['publicado']) . ", às " . date('G\\hi', strtotime($p['publicado'])) . "\n";
+    if ($atualizado) $mdTxt .= "- Atualizado em: " . data_br($p['atualizado']) . ", às " . date('G\\hi', strtotime($p['atualizado'])) . "\n";
+    $mdTxt .= "- Categoria: " . $cat['nome'] . " (" . ($noticia ? 'notícia' : 'guia') . ")\n";
+    $mdTxt .= "- Endereço original: " . abs_url($p['url']) . "\n\n";
+    if (!empty($p['resumo'])) { $mdTxt .= "## Resumo rápido\n\n"; foreach ($p['resumo'] as $r) $mdTxt .= "- " . md_inline($r) . "\n"; $mdTxt .= "\n"; }
+    if ($noticia && !empty($p['lead'])) $mdTxt .= "**" . ($p['dataline'] ?? '') . "** " . md_inline($p['lead']) . "\n\n";
+    if (!$noticia && !empty($p['introducao'])) $mdTxt .= md($p['introducao']) . "\n\n";
+    $mdTxt .= md($p['conteudo']) . "\n\n---\n\n" . $cfg['nome'] . " — " . abs_url('/') . " — Contato: " . $cfg['email_contato'] . "\n";
+    file_put_contents($OUT . '/' . $p['slug'] . '.md', $mdTxt);
 }
 
 /* ======================= AUTORES ======================= */
@@ -524,7 +572,7 @@ file_put_contents("$OUT/robots.txt", "User-agent: *\nAllow: /\n\n# Buscadores de
 $llms = "# {$cfg['nome']}\n\n> {$cfg['descricao']}\n\nSite de vagas de emprego e notícias de trabalho do Espírito Santo, com foco em Grande Vitória, Guarapari, Anchieta e Piúma. Toda matéria traz link para a fonte oficial (SINE, prefeituras, órgãos públicos). Não cobramos nada de candidatos.\n\nContato: {$cfg['email_contato']}\n\n## Seções\n\n- [Vagas de emprego]($D/vagas-de-emprego/): todas as vagas e oportunidades publicadas\n";
 foreach ($categorias as $c) $llms .= "- [{$c['nome']}]($D/categoria/{$c['slug']}/): " . $c['meta_descricao'] . "\n";
 $llms .= "\n## Publicações\n\n";
-foreach ($posts as $p) $llms .= "- [{$p['titulo']}]($D{$p['url']}): {$p['meta_descricao']}\n";
+foreach ($posts as $p) $llms .= "- [{$p['titulo']}]($D{$p['url']}): {$p['meta_descricao']} Markdown: $D/{$p['slug']}.md\n";
 $llms .= "\n## Autor\n\n";
 foreach ($autores as $a) $llms .= "- [{$a['nome']}]($D/autor/{$a['slug']}/): {$a['cargo']}\n";
 $llms .= "\n## Institucional\n\n";
@@ -562,6 +610,11 @@ file_put_contents("$OUT/_headers", <<<TXT
 
 /*.xml
   Cache-Control: public, max-age=600
+
+/*.md
+  Content-Type: text/markdown; charset=utf-8
+  Cache-Control: public, max-age=600
+  X-Robots-Tag: noindex
 
 TXT);
 
