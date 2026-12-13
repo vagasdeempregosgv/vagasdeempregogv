@@ -39,7 +39,7 @@ O curso não substitui a experiência pedida nas vagas que exigem anos de cartei
 | Telemarketing | 110 | Telemarketing |
 | Administrativo | 28 | Auxiliar Administrativo e Informática Básica |
 
-Soma feita pelo Vagas de Emprego GV com as vagas dos Sines de [Serra](https://vagasdeempregogv.com.br/vagas-sine-serra/), [Cariacica](https://vagasdeempregogv.com.br/vagas-sine-cariacica/), [Vila Velha](https://vagasdeempregogv.com.br/vagas-sine-vila-velha/) e [Vitória](https://vagasdeempregogv.com.br/vagas-sine-vitoria/) no Trabalha Vix, da **Prefeitura de Vitória**. Cada função foi contada em uma área só.
+Soma feita pelo Vagas de Emprego GV com as vagas dos Sines de [Serra](https://vagasdeempregogv.com.br/emprego-na-serra-es/), [Cariacica](https://vagasdeempregogv.com.br/emprego-em-cariacica-es/), [Vila Velha](https://vagasdeempregogv.com.br/emprego-em-vila-velha-es/) e [Vitória](https://vagasdeempregogv.com.br/emprego-em-vitoria-es/) no Trabalha Vix, da **Prefeitura de Vitória**. Cada função foi contada em uma área só.
 
 ## Cursos para comércio e supermercado
 

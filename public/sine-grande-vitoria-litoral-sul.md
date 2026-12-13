@@ -4,14 +4,14 @@
 
 - Autor: [Raimundo Oliveira](https://vagasdeempregogv.com.br/autor/raimundo-oliveira/), Editor do Vagas de Emprego GV
 - Publicado em: 11 de dezembro de 2026, às 23h30
-- Atualizado em: 12 de dezembro de 2026, às 18h46
+- Atualizado em: 12 de dezembro de 2026, às 22h30
 - Categoria: SINE no Espírito Santo (guia)
 - Endereço original: https://vagasdeempregogv.com.br/sine-grande-vitoria-litoral-sul/
 
 ## Resumo rápido
 
 - A Setades lista 10 agências estaduais do Sine no ES. Guarapari não tem agência estadual, mas tem posto municipal na Praia do Morro.
-- Os Sines da Grande Vitória somavam 3.006 vagas abertas em 11/12/2026, segundo o painel Trabalha Vix.
+- A contagem diária das vagas dos Sines da Grande Vitória fica no Agências do Sine VixRH; aqui você vê qual agência atende cada cidade.
 - Para essas vagas, o encaminhamento pode ser feito em qualquer Sine, de acordo com a Prefeitura de Vitória.
 
 Quem procura emprego pelo Sine na Grande Vitória ou no litoral sul do Espírito Santo costuma esbarrar na mesma dúvida: qual agência atende a minha cidade? A resposta muda de município para município, porque parte dos postos é do Estado e parte é das prefeituras.
@@ -47,26 +47,26 @@ Guarapari, Piúma e Iconha não têm agência estadual na lista da Setades. Para
 | Piúma | 16 cargos, 55 vagas, em Anchieta, Piúma e Iconha |
 | Iconha | 4 cargos, 10 vagas, com trabalho em Iconha |
 
-A contagem detalhada, cargo por cargo, está na [lista atualizada de vagas do SINE Anchieta](https://vagasdeempregogv.com.br/sine-anchieta-es-vagas/). Guarapari, mesmo fora da lista estadual, tem um posto municipal do Sine no Centro Administrativo Prefeito Benedito Lyra, na Avenida Paris, 686, na Praia do Morro, das 8h às 17h. Veja o [guia do Sine de Guarapari](https://vagasdeempregogv.com.br/vagas-sine-guarapari/).
+A contagem detalhada, cargo por cargo, está na [lista atualizada de vagas do SINE Anchieta](https://vagasdeempregogv.com.br/sine-anchieta-es-vagas/). Guarapari, mesmo fora da lista estadual, tem um posto municipal do Sine no Centro Administrativo Prefeito Benedito Lyra, na Avenida Paris, 686, na Praia do Morro, das 8h às 17h. Veja o guia de [emprego em Guarapari](https://vagasdeempregogv.com.br/emprego-em-guarapari-es/), com as vagas da temporada.
 
 ## Sine na Grande Vitória: Vitória, Vila Velha, Serra e Cariacica
 
-Na Grande Vitória, só Cariacica tem agência estadual. Vitória, Vila Velha e Serra são atendidas por postos municipais, que aparecem como Sine Vitória, Sine Vila Velha e Sine Serra no painel Trabalha Vix, da Prefeitura de Vitória. Os endereços abaixo vêm da Setades e das prefeituras, com fonte indicada, e cada posto tem um guia próprio com as vagas por cargo.
+Na Grande Vitória, só Cariacica tem agência estadual. Vitória, Vila Velha e Serra são atendidas por postos municipais, que aparecem como Sine Vitória, Sine Vila Velha e Sine Serra no painel Trabalha Vix, da Prefeitura de Vitória. Os endereços abaixo vêm da Setades e das prefeituras, com fonte indicada. As vagas do dia de cada posto ficam no Agências do Sine VixRH, com link no nome do posto.
 
 | Posto | Endereço | Telefone | Fonte |
 | --- | --- | --- | --- |
-| [Sine Cariacica](https://vagasdeempregogv.com.br/vagas-sine-cariacica/) (estadual) | Rodovia Leste-Oeste, 154, Santo André (Faça Fácil) | (27) 3636‑0047 | [Setades](https://setades.es.gov.br/agencias) |
-| [Sine Vitória](https://vagasdeempregogv.com.br/vagas-sine-vitoria/) (municipal) | Av. Maruípe, 2.544, Itararé (Agência Municipal do Trabalhador) | (27) 3132‑5310 | [Prefeitura de Vitória](https://www.vitoria.es.gov.br/semcid/agencia-municipal-do-trabalhador) |
-| [Sine Vila Velha](https://vagasdeempregogv.com.br/vagas-sine-vila-velha/) (municipal) | Vila do Empreendedor, Subsolo A do Boulevard Shopping, Itaparica | Não divulgado | [Prefeitura, via Tribuna Online](https://tribunaonline.com.br/empregoseestagios/veja-as-vagas-de-emprego-com-carteira-assinada-disponiveis-no-sine-de-vila-velha-301198) |
-| [Sine Serra](https://vagasdeempregogv.com.br/vagas-sine-serra/) (municipal) | Pró-Cidadão, Av. Talma Rodrigues Ribeiro, 5.416, Portal de Jacaraípe | (27) 3252‑7406 | [Prefeitura da Serra](https://maisemprego.serra.es.gov.br/) |
+| [Sine Cariacica](https://sine.vixrh.com/sine-cariacica/) (estadual) | Rodovia Leste-Oeste, 154, Santo André (Faça Fácil) | (27) 3636‑0047 | [Setades](https://setades.es.gov.br/agencias) |
+| [Sine Vitória](https://sine.vixrh.com/sine-vitoria/) (municipal) | Av. Maruípe, 2.544, Itararé (Agência Municipal do Trabalhador) | (27) 3132‑5310 | [Prefeitura de Vitória](https://www.vitoria.es.gov.br/semcid/agencia-municipal-do-trabalhador) |
+| [Sine Vila Velha](https://sine.vixrh.com/sine-vila-velha/) (municipal) | Vila do Empreendedor, Subsolo A do Boulevard Shopping, Itaparica | Não divulgado | [Prefeitura, via Tribuna Online](https://tribunaonline.com.br/empregoseestagios/veja-as-vagas-de-emprego-com-carteira-assinada-disponiveis-no-sine-de-vila-velha-301198) |
+| [Sine Serra](https://sine.vixrh.com/sine-serra/) (municipal) | Pró-Cidadão, Av. Talma Rodrigues Ribeiro, 5.416, Portal de Jacaraípe | (27) 3252‑7406 | [Prefeitura da Serra](https://maisemprego.serra.es.gov.br/) |
 
 Os três postos municipais atendem de segunda a sexta, das 8h às 17h, segundo as prefeituras. Ligue antes de sair de casa para confirmar.
 
-## Quantas vagas os Sines da Grande Vitória têm agora
+## Onde ver as vagas dos Sines da Grande Vitória hoje
 
-O painel Trabalha Vix, da Prefeitura de Vitória, mostrava 3.006 vagas disponíveis nos Sines da Grande Vitória na noite de 11 de dezembro de 2026, e 48.643 vagas ofertadas ao longo de 2026. Segundo a prefeitura, essas vagas estão integradas ao sistema do Ministério do Trabalho e o encaminhamento pode ser feito por qualquer Sine.
+A contagem diária das vagas de cada Sine da Grande Vitória, com as áreas e a escolaridade pedidas, fica no [Agências do Sine VixRH](https://sine.vixrh.com/). A Prefeitura de Vitória informa que essas vagas estão integradas ao sistema do Ministério do Trabalho e que o encaminhamento pode ser feito por qualquer Sine.
 
-Na prática, quem mora em Guarapari ou Vila Velha pode ver uma vaga do Sine Serra no painel e pedir o encaminhamento no posto mais próximo, desde que atenda aos requisitos da vaga. A lista completa, com função, Sine responsável, experiência e escolaridade, fica no [site do Trabalha Vix](https://trabalhavix.vitoria.es.gov.br/).
+Para entender o mercado de trabalho de cada cidade, com empregos formais, salário médio e saldo do Caged, veja os guias de emprego em [Vitória](https://vagasdeempregogv.com.br/emprego-em-vitoria-es/), [Serra](https://vagasdeempregogv.com.br/emprego-na-serra-es/), [Vila Velha](https://vagasdeempregogv.com.br/emprego-em-vila-velha-es/), [Cariacica](https://vagasdeempregogv.com.br/emprego-em-cariacica-es/) e [Guarapari](https://vagasdeempregogv.com.br/emprego-em-guarapari-es/).
 
 ## Documentos para se inscrever e para pedir o seguro-desemprego
 

@@ -30,5 +30,13 @@
     "og_titulo": "Vagas de emprego em Minas Gerais: Sine, cargos abertos e como se candidatar",
     "meta_descricao": "Guias de emprego em cidades de Minas Gerais com dados do Painel de Vagas do Sine-MG: cargos abertos, endereço do Sine, documentos e como se candidatar.",
     "intro": "Guias de emprego para cidades de Minas Gerais, a começar pelo Vale do Rio Doce. Os números de vagas vêm do Painel de Vagas do Sine-MG, mantido pela Secretaria de Estado de Desenvolvimento Social (Sedese), com a data de cada consulta."
+  },
+  {
+    "slug": "emprego-por-cidade",
+    "nome": "Emprego por cidade",
+    "titulo_seo": "Emprego por cidade no ES: mercado de trabalho e vagas",
+    "og_titulo": "Emprego por cidade no Espírito Santo: números, quem contrata e onde procurar",
+    "meta_descricao": "Guias de emprego por cidade no Espírito Santo: empregos formais, salário médio, saldo do Caged, quem está contratando e onde procurar vaga em cada município.",
+    "intro": "Guias do mercado de trabalho de cada cidade do Espírito Santo, com dados do IBGE e do Novo Caged, as empresas e os eventos que estão contratando e os canais para procurar vaga. As vagas do dia no Sine ficam no Agências do Sine VixRH, com link em cada guia."
   }
 ]

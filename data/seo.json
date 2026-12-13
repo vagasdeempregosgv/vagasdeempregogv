@@ -39,31 +39,6 @@
     "og_titulo": "Governador Valadares tem 101 vagas no Sine; atendente de farmácia lidera",
     "meta_descricao": "Vagas de emprego em Governador Valadares (MG): 101 vagas no Sine em 9/12/2026, 30 para PcD, cargos abertos, endereço da Av. Brasil e como se candidatar."
   },
-  "vagas-sine-serra": {
-    "titulo_seo": "Vagas no Sine da Serra ES: cargos, endereço e mutirão",
-    "og_titulo": "Sine da Serra tem 1.121 vagas abertas; 70% não pedem experiência",
-    "meta_descricao": "Vagas no Sine da Serra (ES): 1.121 vagas em 12/12/2026, cargos com mais chances, endereço no Pró-Cidadão e mutirão de 16/12 com 1,2 mil vagas."
-  },
-  "vagas-sine-vila-velha": {
-    "titulo_seo": "Vagas no Sine de Vila Velha ES: cargos, endereço e horário",
-    "og_titulo": "Sine de Vila Velha tem 450 vagas; limpeza e telemarketing lideram",
-    "meta_descricao": "Vagas no Sine de Vila Velha (ES): 450 vagas em 12/12/2026, cargos abertos, endereço no Boulevard Shopping, horário e documentos para levar ao posto."
-  },
-  "vagas-sine-cariacica": {
-    "titulo_seo": "Vagas no Sine de Cariacica ES: cargos, endereços e agência",
-    "og_titulo": "Cariacica tem 694 vagas no Sine e 1.521 na Agência do Trabalhador",
-    "meta_descricao": "Vagas no Sine de Cariacica (ES): 694 vagas em 12/12/2026, cargos abertos, endereço do Faça Fácil, Agência do Trabalhador e documentos para levar."
-  },
-  "vagas-sine-vitoria": {
-    "titulo_seo": "Vagas no Sine de Vitória ES: cargos, endereço e Trabalha Vix",
-    "og_titulo": "Sine de Vitória tem 105 vagas e dá acesso a 2.370 na Grande Vitória",
-    "meta_descricao": "Vagas no Sine de Vitória (ES): 105 vagas em 12/12/2026, cargos abertos, endereço da Agência do Trabalhador em Itararé e como usar o Trabalha Vix."
-  },
-  "vagas-sine-guarapari": {
-    "titulo_seo": "Vagas no Sine de Guarapari ES: endereço, vagas e documentos",
-    "og_titulo": "Guarapari tem Sine na Praia do Morro: veja vagas e como se candidatar",
-    "meta_descricao": "Vagas no Sine de Guarapari (ES): posto na Av. Paris, 686, Praia do Morro, 63 vagas em 7/12/2026, vagas do SINE Anchieta e documentos para levar."
-  },
   "cursos-para-vagas-do-sine": {
     "titulo_seo": "Cursos para vagas do Sine na Grande Vitória: qual fazer",
     "og_titulo": "Qual curso fazer para as vagas do Sine? Veja o indicado para cada área",
@@ -73,5 +48,30 @@
     "titulo_seo": "Trabalhe Conosco ou Sine? Onde mandar currículo no ES",
     "og_titulo": "Trabalhe Conosco ou Sine: qual usar para conseguir emprego no ES",
     "meta_descricao": "Trabalhe Conosco ou Sine? Veja quando usar cada um, os setores que mais contratam no ES e onde está o cadastro de currículo de Extrabom, Imetame e mais."
+  },
+  "emprego-na-serra-es": {
+    "titulo_seo": "Emprego na Serra ES: mercado de trabalho e onde procurar",
+    "og_titulo": "Serra tem 186 mil empregos formais e mutirão com 1,2 mil vagas em dezembro",
+    "meta_descricao": "Emprego na Serra (ES): 185.992 empregos formais, saldo de 2 mil vagas em 2026, comparação com os vizinhos, mutirão de 16/12 e onde procurar vaga."
+  },
+  "emprego-em-vila-velha-es": {
+    "titulo_seo": "Emprego em Vila Velha ES: mercado de trabalho e vagas",
+    "og_titulo": "Vila Velha tem 155 mil empregos formais; veja onde procurar vaga na cidade",
+    "meta_descricao": "Emprego em Vila Velha (ES): 155.502 empregos formais, salário médio, comparação com Vitória e vizinhos, portal Trabalha Vila Velha e onde procurar."
+  },
+  "emprego-em-cariacica-es": {
+    "titulo_seo": "Emprego em Cariacica ES: mercado de trabalho e onde procurar",
+    "og_titulo": "Cariacica abriu 2 mil vagas com carteira em 2026; veja onde procurar emprego",
+    "meta_descricao": "Emprego em Cariacica (ES): saldo de 2 mil vagas em 2026, 78.538 empregos formais, Agência do Trabalhador com 1.521 vagas e onde procurar emprego."
+  },
+  "emprego-em-vitoria-es": {
+    "titulo_seo": "Emprego em Vitória ES: mercado de trabalho e onde procurar",
+    "og_titulo": "Vitória é a cidade que mais gera empregos no ES: veja os números de 2026",
+    "meta_descricao": "Emprego em Vitória (ES): saldo de 4,5 mil vagas com carteira em 2026, 86 empregos formais por 100 moradores e serviços da Agência do Trabalhador."
+  },
+  "emprego-em-guarapari-es": {
+    "titulo_seo": "Emprego em Guarapari ES: temporada e onde procurar vaga",
+    "og_titulo": "Guarapari contrata no verão: veja quem está com vagas e onde procurar",
+    "meta_descricao": "Emprego em Guarapari (ES): mercado de trabalho, salário médio, vagas da temporada de verão no Extraplus e no Sine e onde procurar emprego na cidade."
   }
 }

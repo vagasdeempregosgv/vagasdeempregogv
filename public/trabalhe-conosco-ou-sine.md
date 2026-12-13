@@ -135,7 +135,7 @@ Quem combina os canais certos em dias fixos aproveita mais as vagas, porque muit
 
 | Dia | O que fazer |
 | --- | --- |
-| Segunda | Conferir as vagas novas no [Trabalha Vix](https://trabalhavix.vitoria.es.gov.br/) e nos guias do Sine de [Serra](https://vagasdeempregogv.com.br/vagas-sine-serra/), [Cariacica](https://vagasdeempregogv.com.br/vagas-sine-cariacica/), [Vila Velha](https://vagasdeempregogv.com.br/vagas-sine-vila-velha/), [Vitória](https://vagasdeempregogv.com.br/vagas-sine-vitoria/) e [Guarapari](https://vagasdeempregogv.com.br/vagas-sine-guarapari/) |
+| Segunda | Conferir as vagas novas no [Trabalha Vix](https://trabalhavix.vitoria.es.gov.br/) e nos guias de emprego de [Serra](https://vagasdeempregogv.com.br/emprego-na-serra-es/), [Cariacica](https://vagasdeempregogv.com.br/emprego-em-cariacica-es/), [Vila Velha](https://vagasdeempregogv.com.br/emprego-em-vila-velha-es/), [Vitória](https://vagasdeempregogv.com.br/emprego-em-vitoria-es/) e [Guarapari](https://vagasdeempregogv.com.br/emprego-em-guarapari-es/) |
 | Terça | Ir ao Sine mais próximo pedir encaminhamento para as vagas escolhidas |
 | Quarta | Cadastrar ou atualizar o currículo em dois ou três Trabalhe Conosco da [seção Vagas e Trabalhe Conosco da Rede Vix](https://redevix.com/category/vagas-no-trabalhe-conosco/) |
 | Quinta | Fazer as entrevistas marcadas e responder e-mails das empresas |
