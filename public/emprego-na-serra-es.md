@@ -42,7 +42,7 @@ Empregos formais, salário médio (em salários mínimos) e PIB por pessoa: IBGE
 
 O Sine Serra marcou um mutirão para quarta-feira, 16 de dezembro de 2026, das 8h às 12h, no Pró-Cidadão, em Portal de Jacaraípe, com mais de 1,2 mil vagas e seleção feita na hora por mais de dez empresas, segundo o ES Hoje. Basta levar um documento de identificação com foto.
 
-Há vagas para o público geral e para pessoas com deficiência. Mutirões como esse são a forma mais rápida de sair com entrevista marcada, porque as empresas selecionam no mesmo dia.
+Há vagas para o público geral e para pessoas com deficiência. Mutirões como esse são a forma mais rápida de sair com entrevista marcada, porque as empresas selecionam no mesmo dia. Veja como se preparar na matéria sobre o [mutirão de emprego da Serra](https://vagasdeempregogv.com.br/mutirao-emprego-serra-pro-cidadao/).
 
 ## Onde ver as vagas do Sine de Serra hoje
 

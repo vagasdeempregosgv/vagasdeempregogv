@@ -64,6 +64,10 @@ Para se destacar nas áreas com mais vagas da cidade, um curso curto pode ajudar
 - [Curso de Segurança de Alimentos](https://vixcursos.redevix.com/cursos/curso-de-seguranca-de-alimentos/)
 - [Curso de Atendimento ao Cliente](https://vixcursos.redevix.com/cursos/curso-de-atendimento-ao-cliente/)
 
+## Vagas de verão
+
+Entre dezembro e março, hotéis, restaurantes, parques aquáticos e supermercados de Guarapari reforçam as equipes. As empresas que já estão contratando e os contatos estão no guia de [vagas temporárias de verão em Guarapari](https://vagasdeempregogv.com.br/vagas-temporarias-verao-guarapari/).
+
 ## Perguntas frequentes
 
 ### Quantos empregos formais Guarapari tem?
